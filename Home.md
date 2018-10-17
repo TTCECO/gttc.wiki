@@ -4,13 +4,12 @@ This is the Wiki for the official Go implementation of TTC, A Decentralized and 
 
 Main entry points:
 
-* [Installation Instructions](https://github.com/TTCECO/gttc/wiki/Building-Ethereum)
+* [Installation Instructions](https://github.com/TTCECO/gttc/wiki/Building-GTTC)
 * [Developer/Management API](https://github.com/TTCECO/gttc/wiki/Management-APIs)
 * [Managing Accounts](https://github.com/TTCECO/gttc/wiki/Managing-your-accounts)
 * [Command Line Options](https://github.com/TTCECO/gttc/wiki/Command-Line-Options)
 * [JavaScript Console](https://github.com/TTCECO/gttc/wiki/JavaScript-Console)
 * [Private Network](https://github.com/TTCECO/gttc/wiki/Private-network)
-* [Developers' Guide](https://github.com/TTCECO/gttc/wiki/Developers'-Guide)
-* [Whisper v6](https://github.com/TTCECO/gttc/wiki/Whisper)
+* [Developers' Guide](https://github.com/TTCECO/gttc/wiki/
 
 Sidebar lists all pages.

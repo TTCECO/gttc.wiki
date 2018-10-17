@@ -1,10 +1,10 @@
-[Main Ethereum Wiki](https://github.com/ethereum/wiki/wiki)
+[TTC.ECO](https://ttc.eco)
 
 ### Install and build  
 
-[Installing Ethereum](https://github.com/TTCECO/gttc/wiki/Building-Ethereum)
+[Installing Ethereum](https://github.com/TTCECO/gttc/wiki/Building-GTTC)
 
-[Developers' Guide](https://github.com/TTCECO/gttc/wiki/Developers%27-Guide)
+[Developers' Guide](https://github.com/TTCECO/gttc/wiki/Developers-Guide)
 
 ### Usage
 
@@ -22,18 +22,8 @@
 
 [Management API](https://github.com/TTCECO/gttc/wiki/Management-APIs)
 
-[JSON-RPC server](https://github.com/ethereum/wiki/wiki/JSON-RPC)
 
-### Issues
 
-[FAQ](https://github.com/TTCECO/gttc/wiki/FAQ)
 
-[Reporting issues](https://github.com/TTCECO/gttc/wiki/geth#reporting)
 
-[Community and support](https://github.com/TTCECO/gttc/wiki/geth#community-and-support)
 
-### Developers
-
-[Mobile Clients](https://github.com/TTCECO/gttc/wiki/Mobile-Clients:-Libraries-and-Inproc-Ethereum-Nodes)
-
-[Native DApps](https://github.com/TTCECO/gttc/wiki/Native-DApps:-Go-bindings-to-Ethereum-contracts)
