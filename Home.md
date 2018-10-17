@@ -1,17 +1,16 @@
-* User documentation can be found at our [Ethereum User Guide and reference manual](http://ethereum.gitbooks.io/frontier-guide/content/).
-* For the API reference and developer documentation head over to the auto generated [GoDoc](https://godoc.org/github.com/ethereum/go-ethereum) documentation.
+* For the API reference and developer documentation head over to the auto generated [GoDoc](https://godoc.org/github.com/TTCECO/gttc) documentation.
 
-This is the Wiki for the official Ethereum golang implementation. For generic Ethereum-related information (whitepaper, yellow paper, protocol and interface specs, APIs, DAPP development guides, etc) see the [Ethereum main wiki](https://github.com/ethereum/wiki/wiki). 
+This is the Wiki for the official Go implementation of TTC, A Decentralized and Incentivized Social Networking Protocol.For generic TTC-related information see the [https://www.ttc.eco/](https://www.ttc.eco). 
 
 Main entry points:
 
-* [Installation Instructions](https://github.com/ethereum/go-ethereum/wiki/Building-Ethereum)
-* [Developer/Management API](https://github.com/ethereum/go-ethereum/wiki/Management-APIs)
-* [Managing Accounts](https://github.com/ethereum/go-ethereum/wiki/Managing-your-accounts)
-* [Command Line Options](https://github.com/ethereum/go-ethereum/wiki/Command-Line-Options)
-* [JavaScript Console](https://github.com/ethereum/go-ethereum/wiki/JavaScript-Console)
-* [Private Network](https://github.com/ethereum/go-ethereum/wiki/Private-network)
-* [Developers' Guide](https://github.com/ethereum/go-ethereum/wiki/Developers'-Guide)
-* [Whisper v6](https://github.com/ethereum/go-ethereum/wiki/Whisper)
+* [Installation Instructions](https://github.com/TTCECO/gttc/wiki/Building-Ethereum)
+* [Developer/Management API](https://github.com/TTCECO/gttc/wiki/Management-APIs)
+* [Managing Accounts](https://github.com/TTCECO/gttc/wiki/Managing-your-accounts)
+* [Command Line Options](https://github.com/TTCECO/gttc/wiki/Command-Line-Options)
+* [JavaScript Console](https://github.com/TTCECO/gttc/wiki/JavaScript-Console)
+* [Private Network](https://github.com/TTCECO/gttc/wiki/Private-network)
+* [Developers' Guide](https://github.com/TTCECO/gttc/wiki/Developers'-Guide)
+* [Whisper v6](https://github.com/TTCECO/gttc/wiki/Whisper)
 
 Sidebar lists all pages.

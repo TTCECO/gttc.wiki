@@ -1,20 +1,20 @@
 ```
-$ geth help
+$ gttc help
 NAME:
-   geth - the go-ethereum command line interface
+   gttc - the TTC command line interface
 
-   Copyright 2013-2018 The go-ethereum Authors
+   Copyright 2013-2018 The TTC Authors
 
 USAGE:
-   geth [options] command [command options] [arguments...]
+   gttc [options] command [command options] [arguments...]
    
 VERSION:
-   1.8.11-stable
+   0.0.5-unstable
    
 COMMANDS:
    account           Manage accounts
    attach            Start an interactive JavaScript environment (connect to node)
-   bug               opens a window to report a bug on the geth repo
+   bug               opens a window to report a bug on the gttc repo
    console           Start an interactive JavaScript environment
    copydb            Create a local chain from a target chaindata folder
    dump              Dump a specific block from storage
@@ -161,6 +161,6 @@ MISC OPTIONS:
   
 
 COPYRIGHT:
-   Copyright 2013-2018 The go-ethereum Authors
+   Copyright 2013-2018 The TTC Authors
 
 ```

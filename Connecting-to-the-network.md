@@ -1,20 +1,20 @@
 ## How Peers Are Found
 
-Geth continuously attempts to connect to other nodes on the network
+Gttc continuously attempts to connect to other nodes on the network
 until it has peers. If you have UPnP enabled on your router or run
 ethereum on an Internet-facing server, it will also accept connections
 from other nodes.
 
-Geth finds peers through something called the discovery protocol. In
+Gttc finds peers through something called the discovery protocol. In
 the discovery protocol, nodes are gossipping with each other to find
 out about other nodes on the network. In order to get going initially,
-geth uses a set of bootstrap nodes whose endpoints are recorded in the
+gttc uses a set of bootstrap nodes whose endpoints are recorded in the
 source code.
 
 To change the bootnodes on startup, use the `--bootnodes` option and
 separate the nodes by commas. For example:
 
-    geth --bootnodes enode://pubkey1@ip1:port1,enode://pubkey2@ip2:port2,enode://pubkey3@ip3:port3
+    gttc --bootnodes enode://pubkey1@ip1:port1,enode://pubkey2@ip2:port2,enode://pubkey3@ip3:port3
 
 ## Common Problems With Connectivity
 
@@ -29,7 +29,7 @@ as follows:
   You can use the static nodes feature or `admin.addPeer()` on the console
   to configure connections by hand.
 
-To start geth without the discovery protocol, you can use the `--nodiscover` parameter. You only want this is you are running a test node or an experimental test network with fixed nodes.
+To start gttc without the discovery protocol, you can use the `--nodiscover` parameter. You only want this is you are running a test node or an experimental test network with fixed nodes.
 
 ## Checking Connectivity
 
