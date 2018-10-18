@@ -1,37 +1,39 @@
+Gttc do not change anything related to javaScript-console in go-ethereum codebase. So here is a copy of Documnet from [https://github.com/ethereum/go-ethereum/wiki/JavaScript-Console](https://github.com/ethereum/go-ethereum/wiki/JavaScript-Console), we just replace `gttc` by `gttc` in this document.
+
 Ethereum implements a **javascript runtime environment** (JSRE) that can be used in either interactive (console) or non-interactive (script) mode.
  
 Ethereum's Javascript console exposes the full [web3 JavaScript Dapp API](https://github.com/ethereum/wiki/wiki/JavaScript-API) and the [admin API](https://github.com/ethereum/go-ethereum/wiki/JavaScript-Console#javascript-console-api).
 
 ## Interactive use: the JSRE REPL  Console
 
-The `ethereum CLI` executable `geth` has a JavaScript console (a **Read, Evaluate & Print Loop** = REPL exposing the JSRE), which can be started with the `console` or `attach` subcommand. The `console` subcommands starts the geth node and then opens the console. The `attach` subcommand will not start the geth node but instead tries to open the console on a running geth instance.
+The `gttc CLI` executable `gttc` has a JavaScript console (a **Read, Evaluate & Print Loop** = REPL exposing the JSRE), which can be started with the `console` or `attach` subcommand. The `console` subcommands starts the gttc node and then opens the console. The `attach` subcommand will not start the gttc node but instead tries to open the console on a running gttc instance.
 
-    $ geth console
-    $ geth attach
+    $ gttc console
+    $ gttc attach
 
-The attach node accepts an endpoint in case the geth node is running with a non default ipc endpoint or you would like to connect over the rpc interface.
+The attach node accepts an endpoint in case the gttc node is running with a non default ipc endpoint or you would like to connect over the rpc interface.
 
-    $ geth attach ipc:/some/custom/path
-    $ geth attach http://191.168.1.1:8545
-    $ geth attach ws://191.168.1.1:8546
+    $ gttc attach ipc:/some/custom/path
+    $ gttc attach http://191.168.1.1:8545
+    $ gttc attach ws://191.168.1.1:8546
 
-Note that by default the geth node doesn't start the http and weboscket service and not all functionality is provided over these interfaces due to security reasons. These defaults can be overridden when the `--rpcapi` and `--wsapi` arguments when the geth node is started, or with [admin.startRPC](admin_startRPC) and [admin.startWS](admin_startWS).
+Note that by default the gttc node doesn't start the http and weboscket service and not all functionality is provided over these interfaces due to security reasons. These defaults can be overridden when the `--rpcapi` and `--wsapi` arguments when the gttc node is started, or with [admin.startRPC](admin_startRPC) and [admin.startWS](admin_startWS).
 
 If you need log information, start with:
 
-    $ geth --verbosity 5 console 2>> /tmp/eth.log
+    $ gttc --verbosity 5 console 2>> /tmp/eth.log
 
 Otherwise mute your logs, so that it does not pollute your console:
 
-    $ geth console 2>> /dev/null
+    $ gttc console 2>> /dev/null
 
 or 
 
-    $ geth --verbosity 0 console
+    $ gttc --verbosity 0 console
 
-Geth has support to load custom JavaScript files into the console through the `--preload` argument. This can be used to load often used functions, setup web3 contract objects, or ...
+gttc has support to load custom JavaScript files into the console through the `--preload` argument. This can be used to load often used functions, setup web3 contract objects, or ...
 ```
-geth --preload "/my/scripts/folder/utils.js,/my/scripts/folder/contracts.js" console
+gttc --preload "/my/scripts/folder/utils.js,/my/scripts/folder/contracts.js" console
 ```
 
 
@@ -39,14 +41,14 @@ geth --preload "/my/scripts/folder/utils.js,/my/scripts/folder/contracts.js" con
 
 It's also possible to execute files to the JavaScript interpreter. The `console` and `attach` subcommand accept the `--exec` argument which is a javascript statement. 
 
-    $ geth --exec "eth.blockNumber" attach
+    $ gttc --exec "eth.blockNumber" attach
 
-This prints the current block number of a running geth instance.
+This prints the current block number of a running gttc instance.
 
 Or execute a local script with more complex statements on a remote node over http:
 
-    $ geth --exec 'loadScript("/tmp/checkbalances.js")' attach http://123.123.123.123:8545
-    $ geth --jspath "/tmp" --exec 'loadScript("checkbalances.js")' attach http://123.123.123.123:8545
+    $ gttc --exec 'loadScript("/tmp/checkbalances.js")' attach http://123.123.123.123:8545
+    $ gttc --jspath "/tmp" --exec 'loadScript("checkbalances.js")' attach http://123.123.123.123:8545
 
 Use the `--jspath <path/to/my/js/root>` to set a libdir for your js scripts. Parameters to `loadScript()` with no absolute path will be understood relative to this directory.
 
