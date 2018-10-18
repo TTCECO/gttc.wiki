@@ -1,4 +1,4 @@
-Gttc do not change anything related to javaScript-console in go-ethereum codebase. So here is a copy of Documnet from [https://github.com/ethereum/go-ethereum/wiki/JavaScript-Console](https://github.com/ethereum/go-ethereum/wiki/JavaScript-Console), we just replace `gttc` by `gttc` in this document.
+Gttc do not change anything related to javaScript-console in go-ethereum codebase. So here is a copy of Documnet from [https://github.com/ethereum/go-ethereum/wiki/JavaScript-Console](https://github.com/ethereum/go-ethereum/wiki/JavaScript-Console), we just replace `geth` by `gttc` in this document.
 
 Ethereum implements a **javascript runtime environment** (JSRE) that can be used in either interactive (console) or non-interactive (script) mode.
  
