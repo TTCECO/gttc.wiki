@@ -7,7 +7,7 @@ Clone the repository to a directory of your choosing:
 ```shell
 git clone https://github.com/TTCECO/gttc
 ```
-Install latest distribution of Go (v1.7) if you don't have it already:
+Install latest distribution of Go (v1.11) if you don't have it already:
 
 [See instructions](https://github.com/TTCECO/gttc/wiki/Installing-Go#ubuntu-1404)
 
