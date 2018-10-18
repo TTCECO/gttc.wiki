@@ -19,8 +19,8 @@ sudo apt-get install -y build-essential golang
 
 Finally, build the `gttc` program using the following command.
 ```shell
-cd gttc/cmd/gttc
-go build
+cd gttc
+make gttc
 ```
 
-You can copy gttc to your path and run `./gttc --testnet` to start your node and connect to our testnet.
+You can now run `build/bin/gttc --testnet` to start your node and connect to our testnet.
