@@ -2,7 +2,7 @@
 
 ### Install and build  
 
-[Installing Ethereum](https://github.com/TTCECO/gttc/wiki/Building-GTTC)
+[Installing Gttc](https://github.com/TTCECO/gttc/wiki/Building-GTTC)
 
 [Developers' Guide](https://github.com/TTCECO/gttc/wiki/Developers-Guide)
 
