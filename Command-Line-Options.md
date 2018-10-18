@@ -1,9 +1,9 @@
 ```
 $ gttc help
 NAME:
-   gttc - the TTC command line interface
+   gttc - the gttc command line interface
 
-   Copyright 2013-2018 The TTC Authors
+   Copyright 2013-2018 The TTCECO Authors
 
 USAGE:
    gttc [options] command [command options] [arguments...]
@@ -14,7 +14,7 @@ VERSION:
 COMMANDS:
    account           Manage accounts
    attach            Start an interactive JavaScript environment (connect to node)
-   bug               opens a window to report a bug on the gttc repo
+   bug               opens a window to report a bug on the geth repo
    console           Start an interactive JavaScript environment
    copydb            Create a local chain from a target chaindata folder
    dump              Dump a specific block from storage
@@ -34,33 +34,33 @@ COMMANDS:
    wallet            Manage Ethereum presale wallets
    help, h           Shows a list of commands or help for one command
    
-ETHEREUM OPTIONS:
-  --config value                    TOML configuration file
-  --datadir "/home/ligi/.ethereum"  Data directory for the databases and keystore
-  --keystore                        Directory for the keystore (default = inside the datadir)
-  --nousb                           Disables monitoring for and managing USB hardware wallets
-  --networkid value                 Network identifier (integer, 1=Frontier, 2=Morden (disused), 3=Ropsten, 4=Rinkeby) (default: 1)
-  --testnet                         Ropsten network: pre-configured proof-of-work test network
-  --rinkeby                         Rinkeby network: pre-configured proof-of-authority test network
-  --syncmode "fast"                 Blockchain sync mode ("fast", "full", or "light")
-  --gcmode value                    Blockchain garbage collection mode ("full", "archive") (default: "full")
-  --ethstats value                  Reporting URL of a ethstats service (nodename:secret@host:port)
-  --identity value                  Custom node name
-  --lightserv value                 Maximum percentage of time allowed for serving LES requests (0-90) (default: 0)
-  --lightpeers value                Maximum number of LES client peers (default: 100)
-  --lightkdf                        Reduce key-derivation RAM & CPU usage at some expense of KDF strength
+GTTC OPTIONS:
+  --config value                               TOML configuration file
+  --datadir "/Users/tataufo/Library/Ethereum"  Data directory for the databases and keystore
+  --keystore                                   Directory for the keystore (default = inside the datadir)
+  --nousb                                      Disables monitoring for and managing USB hardware wallets
+  --networkid value                            Network identifier (integer, 1=Frontier, 2=Morden (disused), 3=Ropsten, 4=Rinkeby) (default: 1)
+  --testnet                                    TTC test network: pre-configured delegate-proof-of-stake test network
+  --rinkeby                                    Rinkeby network: pre-configured proof-of-authority test network
+  --syncmode "fast"                            Blockchain sync mode ("fast", "full", or "light")
+  --gcmode value                               Blockchain garbage collection mode ("full", "archive") (default: "full")
+  --ethstats value                             Reporting URL of a ethstats service (nodename:secret@host:port)
+  --identity value                             Custom node name
+  --lightserv value                            Maximum percentage of time allowed for serving LES requests (0-90) (default: 0)
+  --lightpeers value                           Maximum number of LES client peers (default: 100)
+  --lightkdf                                   Reduce key-derivation RAM & CPU usage at some expense of KDF strength
   
 DEVELOPER CHAIN OPTIONS:
   --dev               Ephemeral proof-of-authority network with a pre-funded developer account, mining enabled
   --dev.period value  Block period to use in developer mode (0 = mine only if transaction pending) (default: 0)
   
 ETHASH OPTIONS:
-  --ethash.cachedir                     Directory to store the ethash verification caches (default = inside the datadir)
-  --ethash.cachesinmem value            Number of recent ethash caches to keep in memory (16MB each) (default: 2)
-  --ethash.cachesondisk value           Number of recent ethash caches to keep on disk (16MB each) (default: 3)
-  --ethash.dagdir "/home/ligi/.ethash"  Directory to store the ethash mining DAGs (default = inside home folder)
-  --ethash.dagsinmem value              Number of recent ethash mining DAGs to keep in memory (1+GB each) (default: 1)
-  --ethash.dagsondisk value             Number of recent ethash mining DAGs to keep on disk (1+GB each) (default: 2)
+  --ethash.cachedir                         Directory to store the ethash verification caches (default = inside the datadir)
+  --ethash.cachesinmem value                Number of recent ethash caches to keep in memory (16MB each) (default: 2)
+  --ethash.cachesondisk value               Number of recent ethash caches to keep on disk (16MB each) (default: 3)
+  --ethash.dagdir "/Users/tataufo/.ethash"  Directory to store the ethash mining DAGs (default = inside home folder)
+  --ethash.dagsinmem value                  Number of recent ethash mining DAGs to keep in memory (1+GB each) (default: 1)
+  --ethash.dagsondisk value                 Number of recent ethash mining DAGs to keep on disk (1+GB each) (default: 2)
   
 TRANSACTION POOL OPTIONS:
   --txpool.nolocals            Disables price exemptions for locally submitted transactions
@@ -120,7 +120,7 @@ MINER OPTIONS:
   --mine                    Enable mining
   --minerthreads value      Number of CPU threads to use for mining (default: 8)
   --etherbase value         Public address for block mining rewards (default = first account created) (default: "0")
-  --targetgaslimit value    Target gas limit sets the artificial target gas floor for the blocks to mine (default: 4712388)
+  --targetgaslimit value    Target gas limit sets the artificial target gas floor for the blocks to mine (default: 50000000)
   --gasprice "18000000000"  Minimal gas price to accept for mining a transactions
   --extradata value         Block extra data set by the miner (default = client version)
   
@@ -161,6 +161,19 @@ MISC OPTIONS:
   
 
 COPYRIGHT:
-   Copyright 2013-2018 The TTC Authors
-
+   Copyright 2018 The TTCECO Authors
 ```
+
+* For browser branch, there are more options about database settings.
+```
+BROWSER OPTIONS:
+  --browser           Enable browser (bm)
+  --bm.driver value   Browser database driver (default: "mysql")
+  --bm.ip value       Browser database IP  (default: "127.0.0.1")
+  --bm.port value     Browser database port (default: 3306)
+  --bm.dbname value   Browser database dbname (default: "test")
+  --bm.user value     Browser database user (default: "root")
+  --bm.pass value     Browser database password
+  --bm.web            Enable browser web
+  --bm.webport value  Enable browser web port (default: 80)
+```  
