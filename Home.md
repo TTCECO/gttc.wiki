@@ -11,6 +11,6 @@ Main entry points:
 * [Command Line Options](https://github.com/TTCECO/gttc/wiki/Command-Line-Options)
 * [JavaScript Console](https://github.com/TTCECO/gttc/wiki/JavaScript-Console)
 * [Private Network](https://github.com/TTCECO/gttc/wiki/Private-network)
-* [Developers' Guide](https://github.com/TTCECO/gttc/wiki/
+* [Developers' Guide](https://github.com/TTCECO/gttc/wiki/)
 
 Sidebar lists all pages.
