@@ -1,4 +1,5 @@
 * For the API reference and developer documentation head over to the auto generated [GoDoc](https://godoc.org/github.com/TTCECO/gttc) documentation.
+* GTTC is base on go-ethereum code, so if you find `geth` in this wiki, replace it with `gttc` and try again ;-)
 
 This is the Wiki for the official Go implementation of TTC, A Decentralized and Incentivized Social Networking Protocol.For generic TTC-related information see the [https://www.ttc.eco/](https://www.ttc.eco). 
 
