@@ -124,7 +124,7 @@ What would you like to do? (default = stats)
 $ gttc --datadir node1/ init genesis.json
 $ gttc --datadir node2/ init genesis.json
 ```
-
+* if old data in node folder, please remove them before initialize.
 #### Create bootnode
 
 ```
