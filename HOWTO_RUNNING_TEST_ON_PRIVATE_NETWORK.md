@@ -17,7 +17,7 @@ $ gttc --datadir node1/ account new
 $ gttc --datadir node2/ account new
 ```
 
-#### Write account info into files for run network
+#### Write account info into files for run network 
 
 ```
 $ echo 'node1_address' >> account.txt
@@ -82,7 +82,7 @@ How many minutes delay to create first block ? (default = 5 minutes)
 > 5
 
 Which accounts are vote by themselves to seal the block?(least one, those accounts will be auto pre-funded)
-(The follow two address are from step Create user account)
+(The follow two address can be found in account.txt)
 > 0xfa846876ef5ed3826e483303f42d987a66af8e15 
 > 0x62739566c666df9a057d7e7c92898511d4e64c07
 > 0x
@@ -138,10 +138,9 @@ $ bootnode -nodekey boot.key -verbosity 9 -addr :30310
 ```
 
 #### Run node1 and node2
-The address unlocked should be replaced by the address be created and filled when use puppeth to create genesis.json 
-
-The enode address should be replaced by the hash value show on last step.
-
+* The address unlocked should be replaced by the address in account.txt
+* The enode address should be replaced by the hash value show on last step.
+* The networkid is the ChinaId in genesis.json file
 ```
 $ gttc --datadir node1/ --syncmode 'full' --port 30311 --rpc --rpcaddr 'localhost' --rpcport 8501 --rpcapi 'personal,db,eth,net,web3,txpool,miner,net' --bootnodes 'enode://20940eac58b9e615706ea3c357c409aecbb44998d1388db49a8df61e727f92029019708b2ad69467f94eef9a49b5d4ffb2cc1e71bb06addeb134fe8bdbc62153@127.0.0.1:30310' --networkid 1014 --gasprice '1' -unlock 'fa846876ef5ed3826e483303f42d987a66af8e15' --password node1/password.txt --mine
 ```
