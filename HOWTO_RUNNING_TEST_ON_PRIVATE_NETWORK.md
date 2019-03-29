@@ -138,7 +138,10 @@ $ bootnode -nodekey boot.key -verbosity 9 -addr :30310
 ```
 
 #### Run node1 and node2
-The address unlocked should be replace by the address be created and filled when use puppeth to create genesis.json 
+The address unlocked should be replaced by the address be created and filled when use puppeth to create genesis.json 
+
+The enode address should be replaced by the hash value show on last step.
+
 ```
 $ gttc --datadir node1/ --syncmode 'full' --port 30311 --rpc --rpcaddr 'localhost' --rpcport 8501 --rpcapi 'personal,db,eth,net,web3,txpool,miner,net' --bootnodes 'enode://20940eac58b9e615706ea3c357c409aecbb44998d1388db49a8df61e727f92029019708b2ad69467f94eef9a49b5d4ffb2cc1e71bb06addeb134fe8bdbc62153@127.0.0.1:30310' --networkid 1014 --gasprice '1' -unlock 'fa846876ef5ed3826e483303f42d987a66af8e15' --password node1/password.txt --mine
 ```
