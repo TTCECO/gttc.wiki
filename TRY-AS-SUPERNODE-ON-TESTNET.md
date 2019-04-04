@@ -2,21 +2,21 @@
 First you can follow https://github.com/TTCECO/gttc/wiki/Building-GTTC to install gttc on server (make sure is release/v0.1.4)
 
 ## Create your new account(address) by gttc
-'''
+```shell
 gttc --datadir node1/ account new
-'''
+```
 your key file will be found in node1/keystore, do not forget the password when you create this address
 
 ## Supernode on Testnet
 Use the follow command to start node as super node
-'''
+```shell
 gttc --datadir node1/ --testnet -unlock '217f8723d255f0ce25e1467f9cd35dd191ad029f' --password pass.txt --mine
-'''
+```
 replace 217f8723d255f0ce25e1467f9cd35dd191ad029f with the address you create in step 2, and make sure your password use in step 2 saved in pass.txt file
 
 Now you will see the log like :
 
-'''
+```shell
 INFO [04-05|07:15:07] Maximum peer count                       ETH=25 LES=0 total=25
 INFO [04-05|07:15:07] Starting peer-to-peer node               instance=gttc/v0.1.4-stable/darwin-amd64/go1.11.4
 INFO [04-05|07:15:07] Allocated cache and file handles         database=/Users/liupeng/tmp/node1/gttc/chaindata cache=768 handles=128
@@ -58,7 +58,7 @@ WARN [04-05|07:15:24] Block sealing failed                     err=unauthorized
 ^CINFO [04-05|07:15:24] Got interrupt, shutting down... 
 INFO [04-05|07:15:24] IPC endpoint closed                      endpoint=/Users/liupeng/tmp/node1/gttc.ipc
 INFO [04-05|07:15:24] Writing cached state to disk             block=68278 hash=59cebf…0ba0d9 root=4b5d16…dd111e
-'''
+```
 
 ## Final Step
 Send your address to us. we will vote your address as super node for try. 
