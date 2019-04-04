@@ -40,3 +40,6 @@ make gttc
 You can now run `build/bin/gttc` to start your node and connect to our **Mainnet**.
 
 `build/bin/gttc --testnet` is used to connect our **Testnet**.
+
+
+If you want to try as supernode on Testnet, please follow the [Try as Supernode on Testnet](https://github.com/TTCECO/gttc/wiki/TRY-AS-SUPERNODE-ON-TESTNET)
