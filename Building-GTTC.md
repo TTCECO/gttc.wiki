@@ -18,8 +18,12 @@ Download gttc code by go get
 ```shell
 go get github.com/TTCECO/gttc
 ```
-
 gttc will be found in **$GOPATH/src/github.com/TTCECO/gttc** on your server.
+
+Or you can clone the gttc project from github and move the gttc into **$GOPATH/src/github.com/TTCECO/**
+```shell
+git clone https://github.com/TTCECO/gttc.git
+```
 
 Check out the last release version
 
