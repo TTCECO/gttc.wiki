@@ -19,7 +19,7 @@ Download gttc code by go get
 go get github.com/TTCECO/gttc
 ```
 
-gttc will be found in **$GOPATH/src/TTCECO/gttc** on your server.
+gttc will be found in **$GOPATH/src/github.com/TTCECO/gttc** on your server.
 
 Check out the last release version
 
