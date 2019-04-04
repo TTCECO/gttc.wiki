@@ -24,7 +24,7 @@ gttc will be found in **$GOPATH/src/github.com/TTCECO/gttc** on your server.
 Check out the last release version
 
 ```shell
-cd $GOPATH/src/TTCECO/gttc
+cd $GOPATH/src/github.com/TTCECO/gttc
 git checkout release/v0.1.4
 
 ```
