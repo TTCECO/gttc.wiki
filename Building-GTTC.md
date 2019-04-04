@@ -1,12 +1,6 @@
 ## Building from source
 
-### Building Gttc (command line client)
-
-Clone the repository to a directory of your choosing:
-
-```shell
-git clone https://github.com/TTCECO/gttc
-```
+#### Install Golang
 Install latest distribution of Go (v1.11) if you don't have it already:
 
 [See instructions](https://github.com/TTCECO/gttc/wiki/Installing-Go#ubuntu-1404)
@@ -17,10 +11,28 @@ Building `gttc` requires Go and C compilers to be installed:
 sudo apt-get install -y build-essential golang
 ```
 
-Finally, build the `gttc` program using the following command.
+#### Download & Build
+
+Download gttc code by go get
+
 ```shell
-cd gttc
-make gttc
+go get github.com/TTCECO/gttc
 ```
 
-You can now run `build/bin/gttc --testnet` to start your node and connect to our testnet.
+gttc will be found in **$GOPATH/src/TTCECO/gttc** on your server.
+
+Check out the last release version
+
+```shell
+cd $GOPATH/src/TTCECO/gttc
+git checkout release/v0.1.4
+
+```
+
+Finally, build the `gttc` program using the following command.
+```shell
+make gttc
+```
+You can now run `build/bin/gttc` to start your node and connect to our **Mainnet**.
+
+`build/bin/gttc --testnet` is used to connect our **Testnet**.
