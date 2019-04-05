@@ -55,11 +55,19 @@ INFO [04-05|07:15:21] Commit new mining work                   number=68278 txs=
 INFO [04-05|07:15:24] Imported new chain segment               blocks=1 txs=0 mgas=0.000 elapsed=1.036ms   mgasps=0.000 number=68278 hash=59cebf…0ba0d9 cache=4.70kB
 INFO [04-05|07:15:24] Commit new mining work                   number=68279 txs=0 uncles=0 elapsed=260.935µs
 WARN [04-05|07:15:24] Block sealing failed                     err=unauthorized
-^CINFO [04-05|07:15:24] Got interrupt, shutting down... 
-INFO [04-05|07:15:24] IPC endpoint closed                      endpoint=/Users/liupeng/tmp/node1/gttc.ipc
-INFO [04-05|07:15:24] Writing cached state to disk             block=68278 hash=59cebf…0ba0d9 root=4b5d16…dd111e
 ```
 
+```shell
+INFO [04-05|07:15:24] Imported new chain segment               blocks=1 txs=0 mgas=0.000 elapsed=1.036ms   mgasps=0.000 number=68278 hash=59cebf…0ba0d9 cache=4.70kB
+```
+Means you sync block from our testnet one by one.
+
+```shell
+INFO [04-05|07:15:24] Commit new mining work                   number=68279 txs=0 uncles=0 elapsed=260.935µs
+WARN [04-05|07:15:24] Block sealing failed                     err=unauthorized
+```
+Means you already try to seal block as supernode, but do not have enough vote till now.
+
 ## Final Step
-Send your address to us. we will vote your address as super node for try. 
+Send your address to us. we will vote your address as super node temporary for test. 
 
