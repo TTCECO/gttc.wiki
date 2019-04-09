@@ -1,5 +1,5 @@
 ## Install gttc
-First you can follow https://github.com/TTCECO/gttc/wiki/Building-GTTC to install gttc on server (make sure is release/v0.1.4)
+First you can follow [Building GTTC](https://github.com/TTCECO/gttc/wiki/Building-GTTC) to install gttc on server (make sure is release/v0.1.4)
 
 ## Create your new account(address) by gttc
 ```shell
