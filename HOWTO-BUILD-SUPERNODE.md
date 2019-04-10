@@ -1,3 +1,6 @@
+## Step 0: Apply on our Website
+Please visit [TTC Representative Election](https://www.ttc.eco/#/representative)
+
 ## Step 1: Install gttc
 Please follow the instructions on [Building GTTC](https://github.com/TTCECO/gttc/wiki/Building-GTTC) to install gttc on server (make sure is release/v0.1.4)
 
