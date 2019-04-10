@@ -36,7 +36,7 @@ mkdir mynode
 mkdir mynode/keystore
 mv keyfile.json mynode/keystore/
 ```
-Please replace with your own private key **358af7a90596f0cee9d0a98ed24668096acd34dd353c79dacdb7b74e003a66f7** and make sure you remove your pkfile after create key file.
+Please replace **358af7a90596f0cee9d0a98ed24668096acd34dd353c79dacdb7b74e003a66f7** with your own private key, make sure you remove your pkfile after create key file.
 
 ## Step 4: Run Supernode 
 Use the follow command to start node as super node
