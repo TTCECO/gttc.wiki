@@ -18,7 +18,7 @@ The address can be created by the **gttc** command or **TTC Connect**
 mkdir mynode
 gttc --datadir mynode/ account new
 ```
-Your new address will show on the screen, key file will be found in node1/keystore/. Do not forget the password when you create this address, you need this password to unlock your account or get your private key from key file.
+Your new address will show on the screen, key file will be found in mynode/keystore/. Do not forget the password when you create this address, you need this password to unlock your account or get your private key from key file.
 
 ### Choice 2: Use the address create on TTC Connect
 1. Export your private key from TTC Connect
