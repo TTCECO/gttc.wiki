@@ -68,6 +68,9 @@ WARN [04-05|07:15:24] Block sealing failed                     err=unauthorized
 ```
 Means you already try to seal block as supernode, but do not have enough vote till now.
 
-## Final Step
+## Contact us to get vote on Testnet
 Send your address to us. we will vote your address as super node temporary for test. 
 
+## Final Step
+If you want to be a super node on our Mainnet, please view 
+[HOWTO-BUILD-SUPERNODE](https://github.com/TTCECO/gttc/wiki/HOWTO-BUILD-SUPERNODE)
