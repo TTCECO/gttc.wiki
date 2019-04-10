@@ -21,13 +21,13 @@ gttc --datadir mynode/ account new
 Your new address will show on the screen, key file will be found in node1/keystore/. Do not forget the password when you create this address, you need this password to unlock your account or get your private key from key file.
 
 ### Choice 2: Use the address create on TTC Connect
-1 Export your private key from TTC Connect
-2 Build ethkey 
+1. Export your private key from TTC Connect
+2. Build ethkey 
 ```shell
 cd $GOPATH/src/github.com/TTCECO/gttc/cmd/ethkey
 go build 
 ```
-3 Make key file from private key
+3. Make key file from private key
 ```shell
 echo 358af7a90596f0cee9d0a98ed24668096acd34dd353c79dacdb7b74e003a66f7 > pkfile
 ethkey generate --privatekey pkfile
