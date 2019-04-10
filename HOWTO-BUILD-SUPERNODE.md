@@ -102,7 +102,7 @@ WARN [04-05|07:15:24] Block sealing failed                     err=unauthorized
 ```
 Means you already try to seal block as supernode, but do not have enough vote till now.
 
-## Next Step: waiting for the vote of supernode
+## Next Step: waiting for the election of supernode
 
 First loop of vote will be on April 11 - April 15, 2019 
 
