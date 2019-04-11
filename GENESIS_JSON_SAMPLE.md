@@ -17,4 +17,4 @@ we already deploy a private network by this genesis.json file online. Anyone can
 
 #### genesis.json
 
-* [genesis.json](genesis.json)  : `genesis.json file for the testnet we deploy`
+* [genesis.json](genesis.json)  : `genesis.json sample file`
