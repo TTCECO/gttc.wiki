@@ -43,9 +43,16 @@ mv keyfile.json mynode/keystore/
 ```
 Please replace **358af7a90596f0cee9d0a98ed24668096acd34dd353c79dacdb7b74e003a66f7** with your own private key, make sure you remove your pkfile after create key file.
 
-you cloud inspect your keystore file (or get your private key from key file)
+You cloud inspect your keystore file (or get your private key from key file)
 ```shell
 ethkey inspect mynode/keystore/UTC--2019-04-04T23-12-39.782156000Z--217f8723d255f0ce25e1467f9cd35dd191ad029f --private
+```
+By type in your password, the result should like:
+```shell
+Passphrase: 
+Address:        0x217F8723d255F0Ce25e1467f9CD35DD191AD029F
+Public key:     0404e64f34abc2db1c828200382efae917f7bcada845a927fa4ee25a4a162bd80ac57d6e4473e88508e0a71fa1311cf8c45afc46fa2bc9777adc33aa5731baca97
+Private key:    5b5100c2e4283f4208241267c4ce01a1582825372d53fbf87c7eee8a50cfda79
 ```
 Please replace **mynode/keystore/UTC--2019-04-04T23-12-39.782156000Z--217f8723d255f0ce25e1467f9cd35dd191ad029f** with your own path.
 
