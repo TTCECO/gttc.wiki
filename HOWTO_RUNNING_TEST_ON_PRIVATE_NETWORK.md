@@ -34,7 +34,7 @@ $ puppeth
 
 ```
 +-----------------------------------------------------------+
-| Welcome to puppeth, your Ethereum private network manager |
+| Welcome to puppeth, your private network manager          |
 |                                                           |
 | This tool lets you create a new Ethereum network down to  |
 | the genesis block, bootnodes, miners and ethstats servers |
