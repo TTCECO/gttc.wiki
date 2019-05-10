@@ -4,7 +4,7 @@
 Please visit [TTC Representative Election](https://www.ttc.eco/#/representative)
 
 ## Step 1: Install gttc
-Please follow the instructions on [Building GTTC](https://github.com/TTCECO/gttc/wiki/Building-GTTC) to install gttc on server (make sure is release/v0.1.5)
+Please follow the instructions on [Building GTTC](https://github.com/TTCECO/gttc/wiki/Building-GTTC) to install gttc on server (make sure is release/v0.1.6)
 
 ## Step 2: Try Testnet (optional)
 Please follow the instructions on [TRY AS SUPERNODE ON TESTNET](https://github.com/TTCECO/gttc/wiki/TRY-AS-SUPERNODE-ON-TESTNET) do connection test on our Testnet.
