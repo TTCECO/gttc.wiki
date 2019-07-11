@@ -1,5 +1,5 @@
 ## Install gttc
-First you can follow [Building GTTC](https://github.com/TTCECO/gttc/wiki/Building-GTTC) to install gttc on server (make sure is release/v0.1.7)
+First you can follow [Building GTTC](https://github.com/TTCECO/gttc/wiki/Building-GTTC) to install gttc on server (make sure is release/v0.2.0)
 
 ## Create your new account(address) by gttc
 ```shell
@@ -18,11 +18,11 @@ Now you will see the log like :
 
 ```shell
 INFO [04-05|07:15:07] Maximum peer count                       ETH=25 LES=0 total=25
-INFO [04-05|07:15:07] Starting peer-to-peer node               instance=gttc/v0.1.7-unstable/darwin-amd64/go1.11.4
+INFO [04-05|07:15:07] Starting peer-to-peer node               instance=gttc/v0.2.0-stable/darwin-amd64/go1.11.4
 INFO [04-05|07:15:07] Allocated cache and file handles         database=/Users/liupeng/tmp/node1/gttc/chaindata cache=768 handles=128
 INFO [04-05|07:15:09] Persisted trie from memory database      nodes=5 size=839.00B time=12.405µs gcnodes=0 gcsize=0.00B gctime=0s livenodes=1 livesize=0.00B
 INFO [04-05|07:15:09] Initialised chain configuration          config="{ChainID: 8341 Homestead: 1 EIP150: 2 EIP155: 3 EIP158: 3 Byzantium: 4 Constantinople: <nil> Engine: alien}"
-INFO [04-05|07:15:09] Initialised alien configuration          config="{Period:3 Epoch:201600 MaxSignerCount:21 MinVoterBalance:+100000000000000000000 GenesisTimestamp:1554004800 SelfVoteSigners:[[190 104 101 255 203 190 95 151 70 190 245 200 75 145 47 42 217 229 32 117] [73 9 180 229 67 149 222 158 49 58 216 162 37 79 226 220 218 153 233 28] [160 52 53 12 142 128 235 77 21 172 98 49 6 87 178 156 113 27 179 213]] SideChain:false MCRPCClient:<nil> PBFTEnable:false TrantorBlock:<nil> TerminusBlock:<nil> LightConfig:<nil>}"
+INFO [04-05|07:15:09] Initialised alien configuration          config="{Period:3 Epoch:201600 MaxSignerCount:21 MinVoterBalance:+100000000000000000000 GenesisTimestamp:1554004800 SelfVoteSigners:[[190 104 101 255 203 190 95 151 70 190 245 200 75 145 47 42 217 229 32 117] [73 9 180 229 67 149 222 158 49 58 216 162 37 79 226 220 218 153 233 28] [160 52 53 12 142 128 235 77 21 172 98 49 6 87 178 156 113 27 179 213]] SideChain:false MCRPCClient:<nil> PBFTEnable:false TrantorBlock:+695000 TerminusBlock:<nil> LightConfig:<nil>}"
 INFO [04-05|07:15:09] Initialising TTC protocol                versions="[63 62]" network=8341
 INFO [04-05|07:15:09] Loaded most recent local header          number=68275 hash=2b9e11…3f1b3a td=68276
 INFO [04-05|07:15:09] Loaded most recent local full block      number=68275 hash=2b9e11…3f1b3a td=68276
