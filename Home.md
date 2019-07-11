@@ -7,20 +7,16 @@ This is the Wiki for the official Go implementation of TTC, A Decentralized and 
 
 gttc is base on [go-ethereum](https://github.com/ethereum/go-ethereum), the main part be modified is in [consensus](https://github.com/TTCECO/gttc/consensus/) directory. We add a new consensus algorithm named [alien](https://github.com/TTCECO/gttc/consensus/alien/) in it.
 
-Alien is a simple version of DPOS-PBFT consensus algorithm, which contain 7 files in [consensus/alien](https://github.com/TTCECO/gttc/consensus/alien/) and you can find reference about alien on [godoc](https://godoc.org/github.com/TTCECO/gttc/consensus/alien):
+Alien is a simple version of DPOS-PBFT consensus algorithm, which in [consensus/alien](https://github.com/TTCECO/gttc/consensus/alien/) and you can find reference about alien on [godoc](https://godoc.org/github.com/TTCECO/gttc/consensus/alien):
 
-* **alien.go**    : Implement the consensus interface
-* **custom_tx.go** : Process the custom transaction such as vote,proposal,declare and so on...
-* **snapshot.go** : Keep the snapshot of vote and confirm status for each block
-* **snapshot_test.go** : test for snapshot
-* **signer_queue.go**  : calculate the order of signer queue
-* **signer_queue_test.go** : test for signer_queue
-* **api.go**      : API
+* **alien.go**          : Implement the consensus interface
+* **custom_tx.go**      : Process the custom transaction such as vote,proposal,declare and so on...
+* **snapshot.go**       : Keep the snapshot of vote and confirm status for each block
+* **signer_queue.go**   : calculate the order of signer queue
+* **api.go**            : API
+* **cross_chain.go**    : Cross chain communication by custom transaction
 
-
-If you familiar with clique, you will find alien like that very much. We also use header.extra to record the all infomation of current block and keep signature of miner. The snapshot keep vote & confirm information of whole chain, which will be update by each Seal or VerifySeal. By the end of each loop, the miner will calculate the next loop miners from the snapshot. Code annotation will show the details about how it works.
-
-Current test chain is deploy the code of branch v0.0.4
+We use header.extra to record the all information of current block and keep signature of miner. The snapshot keep vote & confirm information of whole chain, which will be update by each Seal or VerifySeal. By the end of each loop, the miner will calculate the next loop miners from the snapshot. Code annotation will show the details about how it works.
 
 #### Minimum requirements
 
