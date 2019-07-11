@@ -3,7 +3,7 @@
 
 Now you will see the log like :
 
-```shell
+
 INFO [07-11|06:32:12] Maximum peer count                       ETH=25 LES=0 total=25
 INFO [07-11|06:32:12] Starting peer-to-peer node               instance=gttc/v0.2.0-stable/linux-amd64/go1.11.5
 INFO [07-11|06:32:12] Allocated cache and file handles         database=/home/dev/ttcnet/node1/gttc/chaindata cache=768 handles=512
@@ -12,4 +12,4 @@ INFO [07-11|06:32:14] Initialised alien configuration          config="{Period:3
 INFO [07-11|06:32:14] Initialising TTC protocol                versions="[63 62]" network=8848
 INFO [07-11|06:32:14] Loaded most recent local header          number=2801761 hash=68d869…dc95fa td=2801762
 INFO [07-11|06:32:14] Loaded most recent local full block      number=2801761 hash=68d869…dc95fa td=2801762
-```
+
