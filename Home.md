@@ -5,7 +5,7 @@ This is the Wiki for the official Go implementation of TTC, A Decentralized and 
 
 #### About gttc
 
-gttc is base on [go-ethereum (v1.8.9)](https://github.com/ethereum/go-ethereum), the main part be modified is in [consensus](https://github.com/TTCECO/gttc/consensus/) directory. We add a new consensus algorithm named [alien](https://github.com/TTCECO/gttc/consensus/alien/) in it.
+gttc is base on [go-ethereum](https://github.com/ethereum/go-ethereum), the main part be modified is in [consensus](https://github.com/TTCECO/gttc/consensus/) directory. We add a new consensus algorithm named [alien](https://github.com/TTCECO/gttc/consensus/alien/) in it.
 
 Alien is a simple version of DPOS-PBFT consensus algorithm, which contain 7 files in [consensus/alien](https://github.com/TTCECO/gttc/consensus/alien/) and you can find reference about alien on [godoc](https://godoc.org/github.com/TTCECO/gttc/consensus/alien):
 
