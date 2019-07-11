@@ -2,9 +2,12 @@
 
 ## Upgrade
 
-Please download and compile the branch release/v0.2.0, and restart your node.
+Please download the new branch **release/v0.2.0**, build gttc, and restart your node.
 
-Now you will see the log like :
+More detail information about build gttc cloud be found on [Building GTTC](https://github.com/TTCECO/gttc/wiki/Building-GTTC)
+
+
+When you restart the node, log will show like below:
 
 ```
 INFO [07-11|06:32:12] Maximum peer count                       ETH=25 LES=0 total=25
