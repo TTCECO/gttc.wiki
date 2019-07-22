@@ -11,6 +11,8 @@ Create new address for side chain miner, if you got more than one super node , p
 ```shell
 ./gttc-t1 --datadir your_side_chain_node_dir/ account new
 ```
+#### Notice 
+All address or hash value is just for sample!
 
 # Step 1 : Setup Coinbase for Sidechain
 
