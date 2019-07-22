@@ -1,8 +1,6 @@
 **DISCLAIMER:**  TTC Foundation makes its contribution on a voluntary basis as a member of the TTC community and is not responsible for ensuring the overall performance of the software or any related applications. We make no representation, warranty, guarantee or undertaking in respect of the software or any related documentation, whether expressed or implied, including but not limited to the warranties or merchantability, fitness for a particular purpose and noninfringement. In no event shall we be liable for any claim, damages or other liability, whether in an action of contract, tort or otherwise, arising from, out of or in connection with the software or documentation or the use or other dealings in the software or documentation. Any test results or performance figures are indicative and will not reflect performance under all conditions. Any reference to any third party or third-party product, service or other resource is not an endorsement or recommendation by TTC Foundation We are not responsible, and disclaim any and all responsibility and liability, for your use of or reliance on any of these resources. Third-party resources may be updated, changed or terminated at any time, so the information here may be out of date or inaccurate.
 
 
-# Why & How about side chain of TTC
-
 # Step 0 : Ready for Sidechain
 
 Download and build gttc from branch/sc-t1, which is the gttc version for this t1 side chain. More information about build gttc, please follow the instructions on [Building GTTC](https://github.com/TTCECO/gttc/wiki/Building-GTTC), just make sure to build branch/sc-t1, not release/v0.2.0
@@ -11,11 +9,11 @@ Download and build gttc from branch/sc-t1, which is the gttc version for this t1
 
 Each supernode should assign an address as miner to delegate this supernode to mine on t1 side chain. This action can be done by custom transaction which sign by this supernode.
 
-Transaction sample:
+#### Transaction sample:
 ```shell
 > eth.sendTransaction({from:eth.accounts[0],to:"76378fc59f3c5a69ee5ba6c23d525ae9f8421992",value:web3.toWei(10),data:web3.toHex("ufo:1:sc:setcb:0x3210000000000000000000000000000000000000000000000000000000000000:")})
 ```
-Data description:
+#### Data description:
 ```shell
 // supernode address, which unlock in console 
 from: eth.accounts[0]
@@ -30,6 +28,10 @@ value: web3.toWei(10)
 data: web3.toHex("ufo:1:sc:setcb:0x3210000000000000000000000000000000000000000000000000000000000000:")  
 ```
 
+#### Notice:
+
+1. The balance of sidechain miner address on t1 side chain will always be zero, so do not use this address do any other tx on side chain.
+2. The sidechain miner address will also used to send confirm transaction about side chain, so if you want to withdraw the miner reward from these address on mainnet, please left at least 10 ttc for system custom transaction.
 
 
 # Step 2 : Start running side chain
