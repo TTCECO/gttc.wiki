@@ -108,4 +108,49 @@ INFO [07-22|09:24:10] Commit new mining work                   number=1 txs=0 un
 
 # Step 3 : Make Sidechain accept by Mainnet
 
+This process need proposal & declare. We will proposal to add this side chain by the transaction as follow, and pay the proposal deposit .
+
+#### Proposal transaction sample
+```shell
+eth.sendTransaction({from:eth.accounts[0],to:eth.accounts[0],value:0,data:web3.toHex("ufo:1:event:proposal:proposal_type:4:sccount:3:screward:10:schash:0x3210000000000000000000000000000000000000000000000000000000000000:vlcnt:10")})
+```
+
+#### Data description:
+```shell
+// type 4 means this is an add side chain proposal
+proposal_type:4
+
+// the block number miner should seal in each mainnet period
+sccount:3
+
+// 10 means the miner reward for this side chain is 10/1000 of mainnet 
+screward:10
+
+// hash name of side chain 
+schash:0x3210000000000000000000000000000000000000000000000000000000000000
+
+// the loop length of this proposal before decide.
+// this number will be large in real mainnet
+vlcnt:10
+```
+ 
+The transaction hash of this proposal transaction will be use for declare transaction which need send by all the super nodes owner. only if the confirm declare on this proposal more than 2/3, this proposal will be success. (2/3 is the stake supernodes delegate, not the number of supernodes )
+
+#### Declare transaction sample
+```shell
+eth.sendTransaction({from:eth.accounts[0],to:eth.accounts[0],value:0,data:web3.toHex("ufo:1:event:declare:hash:t019936d32dd513ecfca27d616aac04e3ed5dff48d5f4118eb57c63d8ff8ccb3b0:decision:yes")})
+```
+
+#### Data description:
+```shell
+// hash value of the proposal transaction
+hash:t019936d32dd513ecfca27d616aac04e3ed5dff48d5f4118eb57c63d8ff8ccb3b0
+
+// the confirm about this proposal (not declare equal to decision:no)
+decision:yes
+```
+
+#### Notice:
+the hash show here is just the sample! please do not use them.
+
 # Step 4 : Charge tgas for Sidechain
