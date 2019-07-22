@@ -5,6 +5,13 @@
 
 Download and build gttc from branch/sc-t1, which is the gttc version for this t1 side chain. More information about build gttc, please follow the instructions on [Building GTTC](https://github.com/TTCECO/gttc/wiki/Building-GTTC), just make sure to build branch/sc-t1, not release/v0.2.0
 
+After build gttc, please rename gttc to gttc-t1, to avoid the confuse.
+
+Create new address for side chain miner, if you got more than one super node , please make sure to build a new address for each one. The miner address can be build on TTC connect or follow command
+```shell
+./gttc-t1 --datadir your_side_chain_node_dir/ account new
+```
+
 # Step 1 : Setup Coinbase for Sidechain
 
 Each supernode should assign an address as miner to delegate this supernode to mine on t1 side chain. This action can be done by custom transaction which sign by this supernode.
@@ -35,6 +42,8 @@ data: web3.toHex("ufo:1:sc:setcb:0x321000000000000000000000000000000000000000000
 
 
 # Step 2 : Start running side chain
+
+
 
 # Step 3 : Make Sidechain accept by Mainnet
 
