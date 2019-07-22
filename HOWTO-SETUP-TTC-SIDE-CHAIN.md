@@ -5,7 +5,32 @@
 
 # Step 0 : Ready for Sidechain
 
+Download and build gttc from branch/sc-t1, which is the gttc version for this t1 side chain. More information about build gttc, please follow the instructions on [Building GTTC](https://github.com/TTCECO/gttc/wiki/Building-GTTC), just make sure to build branch/sc-t1, not release/v0.2.0
+
 # Step 1 : Setup Coinbase for Sidechain
+
+Each supernode should assign an address as miner to delegate this supernode to mine on t1 side chain. This action can be done by custom transaction which sign by this supernode.
+
+Transaction sample:
+```shell
+> eth.sendTransaction({from:eth.accounts[0],to:"76378fc59f3c5a69ee5ba6c23d525ae9f8421992",value:web3.toWei(10),data:web3.toHex("ufo:1:sc:setcb:0x3210000000000000000000000000000000000000000000000000000000000000:")})
+```
+Data description:
+```shell
+// **supernode address, which unlock in console** 
+from: eth.accounts[0]
+
+// **sidechain miner address to delegate this supernode(replace this address by yours)**
+to: 76378fc59f3c5a69ee5ba6c23d525ae9f8421992 
+
+// **initialize fee for setup the side chain coinbase. please keep this in the address miner address, do not whithdraw until you change the side chain miner for this side chain**
+value: web3.toWei(10) 
+
+// **hash name of t1 side chain**
+data: web3.toHex("ufo:1:sc:setcb:0x3210000000000000000000000000000000000000000000000000000000000000:")  
+```
+
+
 
 # Step 2 : Start running side chain
 
