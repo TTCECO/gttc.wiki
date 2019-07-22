@@ -129,7 +129,7 @@ screward:10
 // hash name of side chain 
 schash:0x3210000000000000000000000000000000000000000000000000000000000000
 
-// the loop length of this proposal before decide.
+// the loop length of this proposal before conclusion.
 // this number will be large in real mainnet
 vlcnt:10
 ```
@@ -151,6 +151,43 @@ decision:yes
 ```
 
 #### Notice:
-the hash show here is just the sample! please do not use them.
+The hash show here is just the sample! please do not use them.
 
 # Step 4 : Charge tgas for Sidechain
+
+When the side chain start running, there is no money on side chain, and the miner of side chain not get tgas on side chain (the side chain miner will get ttc on mainnet), so if any app want to use side chain, they need to charge tgas on sidechain.
+
+#### Charging tgas transaction sample
+```shell
+eth.sendTransaction({from:eth.accounts[0],to:eth.accounts[0],value:0,data:web3.toHex("ufo:1:event:proposal:proposal_type:8:scrt:0x74883A82Eb05c1EFfF9C40F6101b7D8E7DE52504:scrf:15000:scrr:100:scrl:1000000:schash:0x4210000000000000000000000000000000000000000000000000000000000000:vlcnt:10")})
+```
+
+#### Data description:
+```shell
+// 8 mean this is a charge tgas proposal
+proposal_type:8
+
+// target address on t1 side chain
+scrt:0x74883A82Eb05c1EFfF9C40F6101b7D8E7DE52504
+
+// charge amount of ttc
+scrf:15000
+
+// the tgas/ttc rate, 100means chage 1 ttc ,you will get 100 tgas on t1 sidechain
+scrr:100
+
+// the length which side chain miners will get all of the charge fee about this charge proposal
+scrl:1000000
+
+// hash name of side chain
+schash:0x4210000000000000000000000000000000000000000000000000000000000000
+
+// the loop length of this proposal before conclusion.
+vlcnt:10
+```
+
+#### Declare sample
+```shell
+eth.sendTransaction({from:eth.accounts[0],to:eth.accounts[0],value:0,data:web3.toHex("ufo:1:event:declare:hash:t019936d32dd513ecfca27d616aac04e3ed5dff48d5f4118eb57c63d8ff8ccb3b0:decision:yes")})
+```
+The declare process is same as last step.
