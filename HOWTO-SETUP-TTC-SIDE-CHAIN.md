@@ -65,6 +65,43 @@ The gttc-t1 also support set the mainnet rpc address for running sidechain, more
 --sca.mainrpcaddr // Address of main chain
 --sca.mainrpcport //  Port of main chain rpc port (default: 0)
 ```
+If your node of side chain running correct, the log information will like below
+
+```shell
+INFO [07-22|09:24:05] Maximum peer count                       ETH=25 LES=0 total=25
+INFO [07-22|09:24:05] Starting peer-to-peer node               instance=gttc/v0.2.0-sidechain-stable/linux-amd64/go1.11.5
+INFO [07-22|09:24:05] Allocated cache and file handles         database=/home/peng/scnet/node1/gttc/chaindata cache=768 handles=512
+INFO [07-22|09:24:05] Writing default main-net genesis block
+INFO [07-22|09:24:05] Persisted trie from memory database      nodes=0 size=0.00B time=3.422µs gcnodes=0 gcsize=0.00B gctime=0s livenodes=1 livesize=0.00B
+INFO [07-22|09:24:05] Initialised chain configuration          config="{ChainID: 8123 Homestead: 1 EIP150: 2 EIP155: 3 EIP158: 3 Byzantium: 4 Constantinople: <nil> Engine: alien}"
+INFO [07-22|09:24:05] Initialised alien configuration          config="{Period:1 Epoch:201600 MaxSignerCount:21 MinVoterBalance:+100000000000000000000 GenesisTimestamp:1554004800 SelfVoteSigners:[] SideChain:false MCRPCClient:<nil> PBFTEnable:false TrantorBlock:+5 TerminusBlock:<nil> LightConfig:<nil>}"
+INFO [07-22|09:24:05] Maximum peer count                       ETH=25 LES=0 total=25
+INFO [07-22|09:24:05] Starting peer-to-peer node               instance=gttc/v0.2.0-sidechain-stable/linux-amd64/go1.11.5
+INFO [07-22|09:24:05] Allocated cache and file handles         database=/home/peng/scnet/node1/gttc/chaindata cache=768 handles=512
+INFO [07-22|09:24:05] Writing default main-net genesis block
+INFO [07-22|09:24:05] Persisted trie from memory database      nodes=0 size=0.00B time=3.422µs gcnodes=0 gcsize=0.00B gctime=0s livenodes=1 livesize=0.00B
+INFO [07-22|09:24:05] Initialised chain configuration          config="{ChainID: 8123 Homestead: 1 EIP150: 2 EIP155: 3 EIP158: 3 Byzantium: 4 Constantinople: <nil> Engine: alien}"
+INFO [07-22|09:24:05] Initialised alien configuration          config="{Period:1 Epoch:201600 MaxSignerCount:21 MinVoterBalance:+100000000000000000000 GenesisTimestamp:1554004800 SelfVoteSigners:[] SideChain:false MCRPCClient:<nil> PBFTEnable:false TrantorBlock:+5 TerminusBlock:<nil> LightConfig:<nil>}"
+INFO [07-22|09:24:05] Initialising TTC protocol                versions="[63 62]" network=8123
+INFO [07-22|09:24:05] Loaded most recent local header          number=0 hash=aed8dd…a45a9d td=1
+INFO [07-22|09:24:05] Loaded most recent local full block      number=0 hash=aed8dd…a45a9d td=1
+INFO [07-22|09:24:05] Loaded most recent local fast block      number=0 hash=aed8dd…a45a9d td=1
+INFO [07-22|09:24:05] Regenerated local transaction journal    transactions=0 accounts=0
+INFO [07-22|09:24:05] Starting P2P networking
+INFO [07-22|09:24:07] UDP listener up                          self=enode://61f22feba7bd39147630431a0001e4348d86c6cf78814901695d00f37601e66ab4e0c01d3eee21dc5b3619639d84a117d59bf6231bd8632cda7d3ee0e3452beb@[::]:30311
+INFO [07-22|09:24:07] RLPx listener up                         self=enode://61f22feba7bd39147630431a0001e4348d86c6cf78814901695d00f37601e66ab4e0c01d3eee21dc5b3619639d84a117d59bf6231bd8632cda7d3ee0e3452beb@[::]:30311
+INFO [07-22|09:24:07] IPC endpoint opened                      url=/home/peng/scnet/node1/gttc.ipc
+INFO [07-22|09:24:07] HTTP endpoint opened                     url=http://localhost:8501           cors= vhosts=localhost
+INFO [07-22|09:24:09] Unlocked account                         address=t1e52eA7b1841D3B98775599e8eA28b3Af2C4b72CD
+INFO [07-22|09:24:09] Transaction pool price threshold updated price=500000000000
+INFO [07-22|09:24:09] Etherbase automatically configured       address=t1e52eA7b1841D3B98775599e8eA28b3Af2C4b72CD
+INFO [07-22|09:24:09] Starting mining operation
+INFO [07-22|09:24:09] Commit new mining work                   number=1 txs=0 uncles=0 elapsed=185.995µs
+INFO [07-22|09:24:09] Commit new mining work                   number=1 txs=0 uncles=0 elapsed=215.742µs
+WARN [07-22|09:24:09] Block sealing failed                     err=unauthorized
+INFO [07-22|09:24:10] Commit new mining work                   number=1 txs=0 uncles=0 elapsed=186.401µs
+
+```
 
 # Step 3 : Make Sidechain accept by Mainnet
 
