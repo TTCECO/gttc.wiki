@@ -102,6 +102,9 @@ WARN [07-22|09:24:09] Block sealing failed                     err=unauthorized
 INFO [07-22|09:24:10] Commit new mining work                   number=1 txs=0 uncles=0 elapsed=186.401µs
 
 ```
+#### Notice
+1. Till now, the side chain will start to seal block. When the supernode of Mainnet have right to seal one block , the side chain miner which delegate that mainnet supernode also have right to seal blocks.
+2. The block height show here is the block height of this side chain , not the mainnet block height. 
 
 # Step 3 : Make Sidechain accept by Mainnet
 
