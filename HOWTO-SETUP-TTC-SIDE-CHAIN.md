@@ -43,7 +43,26 @@ data: web3.toHex("ufo:1:sc:setcb:0x321000000000000000000000000000000000000000000
 
 # Step 2 : Start running side chain
 
+#### Command sample
+```shell
+./gttc-t1 --datadir your_side_chain_node_dir/ --port 30312 --sca -unlock '5320d9e372c2d51cf1f166384142ace1198e32a2' --password pass.txt  --mine
+```
 
+#### Arguments description
+```shell
+--datadir  // the directory of your node
+--port     // listen port of your node
+--sca      // this node is belong to side chain
+--unlock   // side chain miner account
+--password // password for this keystore
+--mine     // mine
+```
+
+The gttc-t1 also support set the mainnet rpc address for running sidechain, more argument 
+```shell
+--sca.mainrpcaddr // Address of main chain
+--sca.mainrpcport //  Port of main chain rpc port (default: 0)
+```
 
 # Step 3 : Make Sidechain accept by Mainnet
 
