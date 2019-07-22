@@ -17,16 +17,16 @@ Transaction sample:
 ```
 Data description:
 ```shell
-// **supernode address, which unlock in console** 
+// supernode address, which unlock in console 
 from: eth.accounts[0]
 
-// **sidechain miner address to delegate this supernode(replace this address by yours)**
+// sidechain miner address to delegate this supernode(replace this address by yours)
 to: 76378fc59f3c5a69ee5ba6c23d525ae9f8421992 
 
-// **initialize fee for setup the side chain coinbase. please keep this in the address miner address, do not whithdraw until you change the side chain miner for this side chain**
+// initialize fee for setup the side chain coinbase. please keep this in the address miner address, do not whithdraw until you change the side chain miner for this side chain
 value: web3.toWei(10) 
 
-// **hash name of t1 side chain**
+// hash name of t1 side chain
 data: web3.toHex("ufo:1:sc:setcb:0x3210000000000000000000000000000000000000000000000000000000000000:")  
 ```
 
