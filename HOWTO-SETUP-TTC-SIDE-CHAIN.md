@@ -48,7 +48,7 @@ data: web3.toHex("ufo:1:sc:setcb:0x321000000000000000000000000000000000000000000
 
 #### Command sample
 ```shell
-./gttc-t1 --datadir your_side_chain_node_dir/ --port 30312 --sca -unlock '5320d9e372c2d51cf1f166384142ace1198e32a2' --password pass.txt  --mine
+./gttc-t1 --datadir your_side_chain_node_dir/ --port 30312 --sca --sca.mainrpcaddr "10.0.142.0" --sca.mainrpcport 8503 -unlock '5320d9e372c2d51cf1f166384142ace1198e32a2' --password pass.txt  --mine
 ```
 
 #### Arguments description
@@ -59,13 +59,10 @@ data: web3.toHex("ufo:1:sc:setcb:0x321000000000000000000000000000000000000000000
 --unlock   // side chain miner account
 --password // password for this keystore
 --mine     // mine
+--sca.mainrpcaddr //  Address of main chain rpc node 
+--sca.mainrpcport //  Port of main chain rpc node 
 ```
 
-The gttc-t1 also support set the mainnet rpc address for running sidechain, more argument 
-```shell
---sca.mainrpcaddr // Address of main chain
---sca.mainrpcport //  Port of main chain rpc port (default: 0)
-```
 If your node of side chain running correct, the log information will like below
 
 ```shell
