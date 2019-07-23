@@ -102,7 +102,8 @@ INFO [07-22|09:24:10] Commit new mining work                   number=1 txs=0 un
 ```
 #### Notice
 1. Till now, the side chain will start to seal block. When the supernode of Mainnet have right to seal one block , the side chain miner which delegate that mainnet supernode also have right to seal blocks.
-2. The block height show here is the block height of this side chain , not the mainnet block height. 
+2. The block height show here is the block height of this side chain , not the mainnet block height.
+3. About the mainnet rpc node address, it recommend to use your own rpc node. but all supernodes still can connect us, we will provide different address for each of supernodes. 
 
 # Step 3 : Make Sidechain accept by Mainnet
 
