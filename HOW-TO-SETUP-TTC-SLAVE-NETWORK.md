@@ -9,7 +9,7 @@ Download and build gttc from branch/sc-t1, which is the gttc version for this t1
 **Notice:**
 
 1. Make sure you are building branch/sc-t1, **not** release/v0.2.0 (**Mainnet still use relase/v0.2.0**)
-2. After building gttc, to avoid further confusion, rename 'gttc' to 'gttc-t1', (**'gttc-t1' is for deploy the slave network.**)
+2. After building gttc, to avoid further confusion, rename 'gttc' to 'gttc-t1', (**gttc-t1 is used for deploy the slave network.**)
 
 Afterward, you need to create a new miner address for slave network. If you are operating more than one Representative node, please make sure to build one new address for each Representative node. You can create miner address using TTC connect or the following command:
 
