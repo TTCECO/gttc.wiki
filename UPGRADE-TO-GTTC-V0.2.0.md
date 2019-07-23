@@ -2,9 +2,9 @@
 
 ## New Features
 
-#### Side Chain Supported
-* multi side-chain 
-* side-chain can be add or remove （proposal/declare mechanism）
+#### Slave Network Supported
+* multi slave network [HOW TO SETUP TTC SLAVE NETWORK](https://github.com/TTCECO/gttc/wiki/HOW-TO-SETUP-TTC-SLAVE-NETWORK)
+* slave network can be add or remove （proposal/declare mechanism）
 * TGAS used as gas on side-chain can be buy from Mainnet 
 #### New Penalty Algorithm
 * optimize the functions relate to find missing block
