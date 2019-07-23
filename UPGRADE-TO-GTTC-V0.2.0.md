@@ -3,7 +3,7 @@
 ## New Features
 
 #### Slave Network Supported
-* multi slave network [HOW TO SETUP TTC SLAVE NETWORK](https://github.com/TTCECO/gttc/wiki/HOW-TO-SETUP-TTC-SLAVE-NETWORK)
+* multi [slave network](https://github.com/TTCECO/gttc/wiki/HOW-TO-SETUP-TTC-SLAVE-NETWORK) 
 * slave network can be add or remove （proposal/declare mechanism）
 * TGAS used as gas on side-chain can be buy from Mainnet 
 #### New Penalty Algorithm
@@ -39,3 +39,6 @@ At the end of fifth line of log information above, show the hard fork block heig
 ```
 ..... 5 186 126 228 76 149 237]] SideChain:false MCRPCClient:<nil> PBFTEnable:false TrantorBlock:+2968888 TerminusBlock:<nil> LightConfig:<nil>}"
 ``` 
+
+
+
