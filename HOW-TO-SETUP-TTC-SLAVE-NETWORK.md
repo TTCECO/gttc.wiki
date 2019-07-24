@@ -177,4 +177,3 @@ The step for the declaration is same as **Step 3 : Add Slave Network to Main Net
 
     eth.sendTransaction({from:eth.accounts[0],to:eth.accounts[0],value:0,data:web3.toHex("ufo:1:event:declare:hash:t019936d32dd513ecfca27d616aac04e3ed5dff48d5f4118eb57c63d8ff8ccb3b0:decision:yes")})
 
-If you require any further information, feel free to contact me ([liupeng@tataufo.com](mailto:liupeng@tataufo.com))
