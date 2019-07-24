@@ -16,7 +16,7 @@ Afterward, you need to create a new miner address for slave network. If you are 
 
 Each Representative should assign a miner address to delegate in order to mine on t1 slave network. This can be done through a customized transaction, signed by a Representative.
 
-This need to be done by Representatives on **Mainnet** console
+This need to be done by Representatives on **Mainnet** 
 
 ```shell
 ./gttc attach your_mainnet_node_dir/gttc.ipc 
@@ -63,7 +63,7 @@ admin.addPeer("enode://adaa6a12dfa1360d178fbff577a13e20299a7f1a1a54419c030ad9136
 
 # **Step 3 : Add Slave Network to Main Network**
 
-Type in the follow command on **Mainnet** console
+This need to be done by Representatives on **Mainnet** 
     
 ```shell
 ./gttc attach your_mainnet_node_dir/gttc.ipc 
