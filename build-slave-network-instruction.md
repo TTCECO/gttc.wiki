@@ -32,7 +32,8 @@ replace "76378fc59f3c5a69ee5ba6c23d525ae9f8421992" by your own slave network min
     ./gttc-t1 --datadir your_slave_network_node_dir/ --port 30312 --sca --sca.mainrpcaddr "34.74.182.148" --sca.mainrpcport 8501 -unlock '76378fc59f3c5a69ee5ba6c23d525ae9f8421992' --password pass.txt --mine
 
 **Notice:**
-replace "76378fc59f3c5a69ee5ba6c23d525ae9f8421992" by your own slave network miner address, which created in step 0.
+1. replace "76378fc59f3c5a69ee5ba6c23d525ae9f8421992" by your own slave network miner address, which created in step 0.
+2. write your password when you create account into pass.txt
 
 ### Official RPC server
 If you do not have local RPC server, please choose one to replace the ip and port in sample code .
