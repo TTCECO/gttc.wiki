@@ -67,7 +67,7 @@ Type in the follow command on **Mainnet** console
     
 ```shell
 ./gttc attach your_mainnet_node_dir/gttc.ipc 
-eth.sendTransaction({from:eth.accounts[0],to:eth.accounts[0],value:0,data:web3.toHex("ufo:1:event:declare:hash:t0dde2f9ae9d23611bd4bc9b1f999e4acb600fe6f200266e82682e7d8c0b2214d3:decision:yes")})
+> eth.sendTransaction({from:eth.accounts[0],to:eth.accounts[0],value:0,data:web3.toHex("ufo:1:event:declare:hash:t0dde2f9ae9d23611bd4bc9b1f999e4acb600fe6f200266e82682e7d8c0b2214d3:decision:yes")})
 ```
 # **Step 4 : Charge tgas for Slave Network**
 
