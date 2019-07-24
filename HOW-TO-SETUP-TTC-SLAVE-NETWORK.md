@@ -19,7 +19,7 @@ Afterward, you need to create a new miner address for slave network. If you are 
 
 Each Representative should assign a miner address to delegate in order to mine on t1 slave network. This can be done through a customized transaction, signed by a Representative.
 
-### Sample **Transaction**
+### Sample **Transaction** (This need to be done by Representatives on Mainnet console)
 
     > eth.sendTransaction({from:eth.accounts[0],to:"76378fc59f3c5a69ee5ba6c23d525ae9f8421992",value:web3.toWei(10),data:web3.toHex("ufo:1:sc:setcb:0x3210000000000000000000000000000000000000000000000000000000000000:")})
 
@@ -137,7 +137,7 @@ This step includes a proposal and a declaration process to add a slave network t
 
 A Representative can propose to add slave network by making a proposal transaction AND sending the proposal deposit. See an example below.
 
-### **Sample Proposal Transaction**
+### **Sample Proposal Transaction** (This Not need to be done by Representatives)
 
     eth.sendTransaction({from:eth.accounts[0],to:eth.accounts[0],value:0,data:web3.toHex("ufo:1:event:proposal:proposal_type:4:sccount:3:screward:10:schash:0x3210000000000000000000000000000000000000000000000000000000000000:vlcnt:10")})
 
@@ -161,9 +161,9 @@ the confirm declare on this proposal more than 2/3, this proposal will be succes
 
 2/3 is the # of votes delegated to Representatives, not the headcount of Representatives
 
-### Sa**mple Declaration Transaction**
+### Sa**mple Declaration Transaction** (This need to be done by Representatives on Mainnet console)
 
-    eth.sendTransaction({from:eth.accounts[0],to:eth.accounts[0],value:0,data:web3.toHex("ufo:1:event:declare:hash:t019936d32dd513ecfca27d616aac04e3ed5dff48d5f4118eb57c63d8ff8ccb3b0:decision:yes")})
+    eth.sendTransaction({from:eth.accounts[0],to:eth.accounts[0],value:0,data:web3.toHex("ufo:1:event:declare:hash:t0dde2f9ae9d23611bd4bc9b1f999e4acb600fe6f200266e82682e7d8c0b2214d3:decision:yes")})
 
 ### **Data Description:**
 
@@ -184,7 +184,7 @@ This step includes a proposal and a declaration process to charge tgas to a newl
 
 At the launching, the slave network does not hold any tgas, which is required for the slave network to run. Hence if a developer wants to utilize the slave network, he/she must request Representatives to first charge tgas on slave network.
 
-### Sample Proposal Transaction
+### Sample Proposal Transaction (Not need do)
 
     eth.sendTransaction({from:eth.accounts[0],to:eth.accounts[0],value:0,data:web3.toHex("ufo:1:event:proposal:proposal_type:8:scrt:0x74883A82Eb05c1EFfF9C40F6101b7D8E7DE52504:scrf:15000:scrr:100:scrl:1000000:schash:0x4210000000000000000000000000000000000000000000000000000000000000:vlcnt:10")})
 
@@ -202,7 +202,7 @@ At the launching, the slave network does not hold any tgas, which is required fo
 
 The step for the declaration is same as **Step 3 : Add Slave Network to Main Network**
 
-### Sample Declaration
+### Sample Declaration 
 
     eth.sendTransaction({from:eth.accounts[0],to:eth.accounts[0],value:0,data:web3.toHex("ufo:1:event:declare:hash:t019936d32dd513ecfca27d616aac04e3ed5dff48d5f4118eb57c63d8ff8ccb3b0:decision:yes")})
 
