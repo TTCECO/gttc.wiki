@@ -24,7 +24,7 @@ Each Representative should assign a miner address to delegate in order to mine o
     > eth.sendTransaction({from:eth.accounts[0],to:"76378fc59f3c5a69ee5ba6c23d525ae9f8421992",value:web3.toWei(10),data:web3.toHex("ufo:1:sc:setcb:0x3210000000000000000000000000000000000000000000000000000000000000:")})
 
 
-**Notice:
+**Notice:**
 replace "76378fc59f3c5a69ee5ba6c23d525ae9f8421992" by your own slave network miner address, which created in step 0.
 
 ### **Data Description:**
