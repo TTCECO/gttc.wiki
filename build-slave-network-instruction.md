@@ -16,10 +16,11 @@ Afterward, you need to create a new miner address for slave network. If you are 
 
 Each Representative should assign a miner address to delegate in order to mine on t1 slave network. This can be done through a customized transaction, signed by a Representative.
 
-### Sample **Transaction** (This need to be done by Representatives on Mainnet console)
+This need to be done by Representatives on **Mainnet** console
 
 ```shell
-eth.sendTransaction({from:eth.accounts[0],to:"76378fc59f3c5a69ee5ba6c23d525ae9f8421992",value:web3.toWei(10),data:web3.toHex("ufo:1:sc:setcb:0x3210000000000000000000000000000000000000000000000000000000000000:")})
+./gttc attach your_mainnet_node_dir/gttc.ipc 
+> eth.sendTransaction({from:eth.accounts[0],to:"76378fc59f3c5a69ee5ba6c23d525ae9f8421992",value:web3.toWei(10),data:web3.toHex("ufo:1:sc:setcb:0x3210000000000000000000000000000000000000000000000000000000000000:")})
 ```
 
 **Notice:**
@@ -27,7 +28,7 @@ replace "76378fc59f3c5a69ee5ba6c23d525ae9f8421992" by your own slave network min
 
 # **Step 2 : Start Running Slave Network**
 
-### Sample **Command**
+###  **Command**
 
     ./gttc-t1 --datadir your_slave_network_node_dir/ --port 30312 --sca --sca.mainrpcaddr "34.74.182.148" --sca.mainrpcport 8501 -unlock '76378fc59f3c5a69ee5ba6c23d525ae9f8421992' --password pass.txt --mine
 
@@ -62,9 +63,10 @@ admin.addPeer("enode://adaa6a12dfa1360d178fbff577a13e20299a7f1a1a54419c030ad9136
 
 # **Step 3 : Add Slave Network to Main Network**
 
-Type in the follow command on Mainnet console
+Type in the follow command on **Mainnet** console
     
 ```shell
+./gttc attach your_mainnet_node_dir/gttc.ipc 
 eth.sendTransaction({from:eth.accounts[0],to:eth.accounts[0],value:0,data:web3.toHex("ufo:1:event:declare:hash:t0dde2f9ae9d23611bd4bc9b1f999e4acb600fe6f200266e82682e7d8c0b2214d3:decision:yes")})
 ```
 # **Step 4 : Charge tgas for Slave Network**
