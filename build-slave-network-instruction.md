@@ -71,4 +71,9 @@ This need to be done by Representatives on **Mainnet**
 ```
 # **Step 4 : Charge tgas for Slave Network**
 
-The command will be update tomorrow
+This need to be done by Representatives on **Mainnet** 
+    
+```shell
+./gttc attach your_mainnet_node_dir/gttc.ipc 
+> eth.sendTransaction({from:eth.accounts[0],to:eth.accounts[0],value:0,data:web3.toHex("ufo:1:event:declare:hash:t029ce4cc6c2f87ba5f8ec9353ace460d0606e9c61678278e12cc03a14afb762ba:decision:yes")})
+```
