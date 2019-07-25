@@ -39,9 +39,9 @@ replace "76378fc59f3c5a69ee5ba6c23d525ae9f8421992" by your own slave network min
 ### Official RPC server
 If you do not have local RPC server, please choose one to replace the ip and port in sample code .
 * IP:`35.200.80.194` Port:`80/8501/8502/8503/8504`
-* IP:`35.205.95.24:8501` Port:`80/8501/8502`
-* IP:`34.74.182.148:8501` Port:`80/8501/8502`
-* IP:`34.85.14.244:8501` Port:`80/8501/8502/8503/8504`
+* IP:`35.205.95.24` Port:`80/8501/8502`
+* IP:`34.74.182.148` Port:`80/8501/8502`
+* IP:`34.85.14.244` Port:`80/8501/8502/8503/8504`
 
 
 ### Slave Network enode list (NOT Mainnet)
