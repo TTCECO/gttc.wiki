@@ -52,13 +52,15 @@ replace "76378fc59f3c5a69ee5ba6c23d525ae9f8421992" by your own slave network min
 
     ./gttc-t1 --datadir your_slave_network_node_dir/ --port 30312 --sca --sca.mainrpcaddr "10.0.142.0" --sca.mainrpcport 8503 -unlock '5320d9e372c2d51cf1f166384142ace1198e32a2' --password pass.txt --mine
 
-### Official RPC server
+### RPC server
 If you do not have local RPC server, please choose one to replace the ip and port in sample code .
-* 35.200.80.194:8501 
-* 35.205.95.24:8501
-* 34.74.182.148:8501
-* 34.85.14.244:8501
+* IP:`35.200.80.194` Port:`80/8501/8502/8503/8504`
+* IP:`35.205.95.24` Port:`80/8501/8502`
+* IP:`34.74.182.148` Port:`80/8501/8502`
+* IP:`34.85.14.244` Port:`80/8501/8502/8503/8504`
 
+If you prefer to use local RPC server(**recommend**), please make sure 
+`alien,eth,net,web3` is contained in --rpcapi
 
 ### Slave Network enode list (NOT Mainnet)
 ```shell
