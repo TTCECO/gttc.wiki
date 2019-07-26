@@ -43,6 +43,8 @@ If you do not have local RPC server, please choose one to replace the ip and por
 * IP:`34.74.182.148` Port:`80/8501/8502`
 * IP:`34.85.14.244` Port:`80/8501/8502/8503/8504`
 
+If you prefer to use local RPC server(**recommend**), please make sure 
+`alien,eth,net,web3` is contained in --rpcapi
 
 ### Slave Network enode list (NOT Mainnet)
 ```shell
