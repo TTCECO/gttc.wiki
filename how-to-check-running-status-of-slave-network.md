@@ -1,6 +1,6 @@
 # Check Running Status of Slave Network
 
-### Step 1: Find Slave Block Height on Mainnet
+## Step 1: Find Slave Block Height on Mainnet
 
 The block height of slave net can be found on **Mainnet**.
 
@@ -15,7 +15,7 @@ The block height of slave net can be found on **Mainnet**.
 
 The number show above **295452** is the max block height received by **Mainnet** from **slavenet** right now.(consider the cross chain tx delay, current slave net block height should be some block higher than this)
 
-### Check Slave Block Height Slave Node
+## Step 2: Check Slave Block Height Slave Node
 The block height of slave net can be found on **Slavenet**.
 
 ```shell
@@ -26,6 +26,7 @@ The block height of slave net can be found on **Slavenet**.
 298283
 
 ```
+The log of slave node should like follow:
 
 ```shell
 INFO [07-30|04:03:27] Commit new mining work                   number=298560 txs=0   uncles=0 elapsed=234.015µs
@@ -44,15 +45,13 @@ INFO [07-30|04:03:31] Commit new mining work                   number=298562 txs
 WARN [07-30|04:03:31] Block sealing failed                     err=unauthorized
 ```
 
-###  **Command**
+## Step 3 :If Slave Node Not Synced
 
-    ./gttc-t1 --datadir your_slave_network_node_dir/ --port 30312 --sca --sca.mainrpcaddr "34.74.182.148" --sca.mainrpcport 8501 -unlock '76378fc59f3c5a69ee5ba6c23d525ae9f8421992' --password pass.txt --mine
+Please check:
 
-**Notice:**
-1. replace "76378fc59f3c5a69ee5ba6c23d525ae9f8421992" by your own slave network miner address, which created in step 0.
-2. write your password when you create account into pass.txt
+#### If the RPC server Slave node current use is functional.
 
-### Official RPC server
+**Official RPC server**
 If you do not have local RPC server, please choose one to replace the ip and port in sample code .
 * IP:`35.190.239.155` Port:`80/8501/8502/8503/8504`
 * IP:`34.77.28.121` Port:`80/8501/8502`
@@ -62,7 +61,9 @@ If you do not have local RPC server, please choose one to replace the ip and por
 If you prefer to use local RPC server(**recommend**), please make sure 
 `alien,eth,net,web3` is contained in --rpcapi
 
-### Slave Network enode list (NOT Mainnet)
+#### If the Slave node have peers.
+
+** Slave Network enode list (NOT Mainnet)
 ```shell
 admin.addPeer("enode://61f22feba7bd39147630431a0001e4348d86c6cf78814901695d00f37601e66ab4e0c01d3eee21dc5b3619639d84a117d59bf6231bd8632cda7d3ee0e3452beb@35.200.80.194:30311")
 admin.addPeer("enode://98fd1836015ac436fe29c39ccc14caf09fb174246398c4625c1fa2b83b27f25c7dcd0febc901b2f9139d39482ed0f97eecf8245111d230337d25cf93a0b1c302@35.200.80.194:30312")
