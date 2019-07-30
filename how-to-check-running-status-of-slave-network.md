@@ -65,7 +65,7 @@ If you prefer to use local RPC server(**recommend**), please make sure
 
 #### If the Slave node have peers.
 
-** Slave Network enode list (NOT Mainnet)
+** Slave Network enode list (NOT Mainnet)**
 
 ```shell
 admin.addPeer("enode://61f22feba7bd39147630431a0001e4348d86c6cf78814901695d00f37601e66ab4e0c01d3eee21dc5b3619639d84a117d59bf6231bd8632cda7d3ee0e3452beb@35.200.80.194:30311")
