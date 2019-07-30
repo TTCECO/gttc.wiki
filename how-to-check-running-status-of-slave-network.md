@@ -12,11 +12,12 @@ instance: gttc/v0.2.0-stable/linux-amd64/go1.11.5
  modules: admin:1.0 alien:1.0 debug:1.0 eth:1.0 miner:1.0 net:1.0 personal:1.0 rpc:1.0 txpool:1.0 web3:1.0
 
 > alien.getSnapshot().sideChainRecord["t03210000000000000000000000000000000000000000000000000000000000000"].maxHeaderNumber
+
 295452
 
 ```
 
-The number show above **295452** is the max block height received by **Mainnet** from **slavenet** right now.
+The number show above **295452** is the max block height received by **Mainnet** from **slavenet** right now.(consider the cross chain tx delay, current slave net block height should be some block higher than this)
 
 ### Check the slave number on log
 
