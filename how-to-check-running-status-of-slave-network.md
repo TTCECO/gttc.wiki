@@ -48,11 +48,8 @@ WARN [07-30|04:03:31] Block sealing failed                     err=unauthorized
 
 ## Step 3 :If Slave Node Not Synced
 
-Please check:
+Please replace --sca.mainrpcaddr "you_current_use_ip" --sca.mainrpcport you_current_use_port by any of follow address, restart this node, and add slave net peers.
 
-#### If the RPC server Slave node current use is functional.
-
-If you do not have local RPC server, please choose one to replace the ip and port in sample code .
 * IP:`35.190.239.155` Port:`80/8501/8502/8503/8504`
 * IP:`34.77.28.121` Port:`80/8501/8502`
 * IP:`34.74.182.148` Port:`80/8501/8502`
@@ -60,8 +57,6 @@ If you do not have local RPC server, please choose one to replace the ip and por
 
 If you prefer to use local RPC server, please make sure 
 `alien,eth,net,web3` is contained in --rpcapi
-
-#### If the Slave node have peers.
 
 ** Slave Network enode list (NOT Mainnet)**
 
