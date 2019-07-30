@@ -14,7 +14,7 @@ The block height of slave net can be found on **Mainnet**.
 ```
 
 The number show above **298280** is the max block height received by **Mainnet** from **Slavenet** right now.
-(consider the cross chain tx delay, current slave net block height should be some block higher than this)
+(consider the cross chain transaction delay, current slave net block height should be higher than this)
 
 ## Step 2: Check Slave Block Height from local Slave Node
 The block height of slave net can be found on **Slavenet**.
