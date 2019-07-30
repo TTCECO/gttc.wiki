@@ -52,8 +52,6 @@ Please check:
 
 #### If the RPC server Slave node current use is functional.
 
-**Official RPC server**
-
 If you do not have local RPC server, please choose one to replace the ip and port in sample code .
 * IP:`35.190.239.155` Port:`80/8501/8502/8503/8504`
 * IP:`34.77.28.121` Port:`80/8501/8502`
