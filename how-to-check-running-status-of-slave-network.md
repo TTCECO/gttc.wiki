@@ -53,6 +53,7 @@ Please check:
 #### If the RPC server Slave node current use is functional.
 
 **Official RPC server**
+
 If you do not have local RPC server, please choose one to replace the ip and port in sample code .
 * IP:`35.190.239.155` Port:`80/8501/8502/8503/8504`
 * IP:`34.77.28.121` Port:`80/8501/8502`
@@ -65,6 +66,7 @@ If you prefer to use local RPC server(**recommend**), please make sure
 #### If the Slave node have peers.
 
 ** Slave Network enode list (NOT Mainnet)
+
 ```shell
 admin.addPeer("enode://61f22feba7bd39147630431a0001e4348d86c6cf78814901695d00f37601e66ab4e0c01d3eee21dc5b3619639d84a117d59bf6231bd8632cda7d3ee0e3452beb@35.200.80.194:30311")
 admin.addPeer("enode://98fd1836015ac436fe29c39ccc14caf09fb174246398c4625c1fa2b83b27f25c7dcd0febc901b2f9139d39482ed0f97eecf8245111d230337d25cf93a0b1c302@35.200.80.194:30312")
