@@ -26,37 +26,21 @@ The block height of slave net can be found on **Slavenet**.
 298283
 
 ```
-**Notice** 
 
-This step should do on the log file of **Slave Network** 
 ```shell
-INFO [07-30|04:03:20] Commit new mining work                   number=295560 txs=0   uncles=0 elapsed=229.289µs
-WARN [07-30|04:03:20] Block sealing failed                     err=unauthorized
-INFO [07-30|04:03:21] Commit new mining work                   number=295560 txs=0   uncles=0 elapsed=218.127µs
-WARN [07-30|04:03:21] Block sealing failed                     err="unknown block"
-INFO [07-30|04:03:22] Commit new mining work                   number=295560 txs=0   uncles=0 elapsed=256.212µs
-WARN [07-30|04:03:22] Block sealing failed                     err=unauthorized
-INFO [07-30|04:03:23] Commit new mining work                   number=295560 txs=0   uncles=0 elapsed=320.021µs
-WARN [07-30|04:03:23] Block sealing failed                     err=unauthorized
-INFO [07-30|04:03:24] Commit new mining work                   number=295560 txs=0   uncles=0 elapsed=245.832µs
-WARN [07-30|04:03:24] Block sealing failed                     err=unauthorized
-INFO [07-30|04:03:25] Commit new mining work                   number=295560 txs=0   uncles=0 elapsed=211.673µs
-WARN [07-30|04:03:25] Block sealing failed                     err=unauthorized
-INFO [07-30|04:03:26] Commit new mining work                   number=295560 txs=0   uncles=0 elapsed=232.423µs
-WARN [07-30|04:03:26] Block sealing failed                     err=unauthorized
-INFO [07-30|04:03:27] Commit new mining work                   number=295560 txs=0   uncles=0 elapsed=234.015µs
+INFO [07-30|04:03:27] Commit new mining work                   number=298560 txs=0   uncles=0 elapsed=234.015µs
 WARN [07-30|04:03:27] Block sealing failed                     err=unauthorized
-INFO [07-30|04:03:28] Commit new mining work                   number=295560 txs=0   uncles=0 elapsed=267.823µs
+INFO [07-30|04:03:28] Commit new mining work                   number=298560 txs=0   uncles=0 elapsed=267.823µs
 WARN [07-30|04:03:28] Block sealing failed                     err=unauthorized
 INFO [07-30|04:03:28] Imported new chain segment               blocks=1   txs=0   mgas=0.000  elapsed=2.510ms   mgasps=0.000   number=295560 hash=484d1d…a8d650 cache=198.55kB
-INFO [07-30|04:03:28] Commit new mining work                   number=295561 txs=0   uncles=0 elapsed=1.222ms
+INFO [07-30|04:03:28] Commit new mining work                   number=298561 txs=0   uncles=0 elapsed=1.222ms
 WARN [07-30|04:03:28] Block sealing failed                     err=unauthorized
 INFO [07-30|04:03:29] Imported new chain segment               blocks=1   txs=0   mgas=0.000  elapsed=2.393ms   mgasps=0.000   number=295561 hash=e30110…515caf cache=191.75kB
-INFO [07-30|04:03:29] Commit new mining work                   number=295562 txs=0   uncles=0 elapsed=359.96µs
+INFO [07-30|04:03:29] Commit new mining work                   number=298562 txs=0   uncles=0 elapsed=359.96µs
 WARN [07-30|04:03:29] Block sealing failed                     err=unauthorized
-INFO [07-30|04:03:30] Commit new mining work                   number=295562 txs=0   uncles=0 elapsed=302.506µs
+INFO [07-30|04:03:30] Commit new mining work                   number=298562 txs=0   uncles=0 elapsed=302.506µs
 WARN [07-30|04:03:30] Block sealing failed                     err="unknown block"
-INFO [07-30|04:03:31] Commit new mining work                   number=295562 txs=0   uncles=0 elapsed=278.207µs
+INFO [07-30|04:03:31] Commit new mining work                   number=298562 txs=0   uncles=0 elapsed=278.207µs
 WARN [07-30|04:03:31] Block sealing failed                     err=unauthorized
 ```
 
