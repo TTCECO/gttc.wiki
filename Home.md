@@ -35,4 +35,7 @@ Main entry points:
 * [Developers' Guide](https://github.com/TTCECO/gttc/wiki/)
 * [Enode list for Mainnet & Slavenet](https://github.com/TTCECO/gttc/wiki/Public-Enode-address)
 
+* [build slave network instruction](https://github.com/TTCECO/gttc/wiki/build-slave-network-instruction)
+* [how to check running status of slave network](https://github.com/TTCECO/gttc/wiki/how-to-check-running-status-of-slave-network)
+
 Sidebar lists all pages.
