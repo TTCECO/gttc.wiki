@@ -33,5 +33,6 @@ Main entry points:
 * [JavaScript Console](https://github.com/TTCECO/gttc/wiki/JavaScript-Console)
 * [Private Network](https://github.com/TTCECO/gttc/wiki/HOWTO_RUNNING_TEST_ON_PRIVATE_NETWORK)
 * [Developers' Guide](https://github.com/TTCECO/gttc/wiki/)
+* [Enode list for Mainnet & Slavenet](https://github.com/TTCECO/gttc/wiki/Public-Enode-address)
 
 Sidebar lists all pages.
