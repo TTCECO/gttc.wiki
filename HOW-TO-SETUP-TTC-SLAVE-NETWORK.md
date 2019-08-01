@@ -30,15 +30,19 @@ replace "76378fc59f3c5a69ee5ba6c23d525ae9f8421992" by your own slave network min
 ### **Data Description:**
 
     // representative address unlocked in console
+
     from: eth.accounts[0]
     
     // a slave network miner address, delegated by a representative. Replace this address with your own.
+
     to: 76378fc59f3c5a69ee5ba6c23d525ae9f8421992
     
     // initialize fee for setting up the slave network coinbase. Please keep this in the miner address. Do not whithdraw unless you change the slave network miner address.
+
     value: web3.toWei(10)
     
     // hash name of t1 slave network
+
     data: web3.toHex("ufo:1:sc:setcb:0x3210000000000000000000000000000000000000000000000000000000000000:")
 
 ### **Notice:**
