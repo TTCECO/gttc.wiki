@@ -39,7 +39,7 @@ make gttc
 ```
 You can now run `build/bin/gttc` to start your node and connect to our **Mainnet**.
 
-`build/bin/gttc --testnet` is used to connect our **Testnet**.
+(`build/bin/gttc --testnet` is used to connect our **Testnet**.)
 
 If the log of your node stop as the follow, mean our default public nodes have reached the maximum connection number。
 
