@@ -58,7 +58,7 @@ INFO [04-05|07:15:11] IPC endpoint opened                      url=/full_path_of
 ```
 
 Please find more **Mainnet** enode address at [Public-Enode-address](https://github.com/TTCECO/gttc/wiki/Public-Enode-address).
-Keeper your node running, use the follow command get into console, and paste the Mainnet Enodes in that console
+Keep your node running, use the follow command get into console, and paste the Mainnet Enodes in that console
 ```shell
 build/bin/gttc attach /full_path_of_my_node/gttc.ipc
 
