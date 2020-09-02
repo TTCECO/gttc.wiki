@@ -4,7 +4,7 @@
 Please visit [TTC Representative Election](https://www.ttc.eco/#/representative)
 
 ## Step 1: Install gttc
-Please follow the instructions on [Building GTTC](https://github.com/TTCECO/gttc/wiki/Building-GTTC) to install gttc on server (make sure is release/v0.2.0)
+Please follow the instructions on [Building GTTC](https://github.com/TTCECO/gttc/wiki/Building-GTTC) to install gttc on server (make sure is release/v0.2.1)
 
 ## Step 2: Try Testnet (optional)
 Please follow the instructions on [TRY AS SUPERNODE ON TESTNET](https://github.com/TTCECO/gttc/wiki/TRY-AS-SUPERNODE-ON-TESTNET) do connection test on our Testnet.
@@ -67,7 +67,7 @@ Now you will see the log like :
 
 ```shell
 INFO [04-05|07:15:07] Maximum peer count                       ETH=25 LES=0 total=25
-INFO [04-05|07:15:07] Starting peer-to-peer node               instance=gttc/v0.2.0-stable/darwin-amd64/go1.11.4
+INFO [04-05|07:15:07] Starting peer-to-peer node               instance=gttc/v0.2.1-stable/darwin-amd64/go1.11.4
 INFO [04-05|07:15:07] Allocated cache and file handles         database=/Users/liupeng/tmp/mynode/gttc/chaindata cache=768 handles=128
 INFO [04-05|07:15:09] Persisted trie from memory database      nodes=5 size=839.00B time=12.405µs gcnodes=0 gcsize=0.00B gctime=0s livenodes=1 livesize=0.00B
 INFO [04-05|07:15:09] Initialised chain configuration          config="{ChainID: 8341 Homestead: 1 EIP150: 2 EIP155: 3 EIP158: 3 Byzantium: 4 Constantinople: <nil> Engine: alien}"
