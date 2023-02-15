@@ -29,7 +29,7 @@ Check out the last release version
 
 ```shell
 cd $GOPATH/src/github.com/TTCECO/gttc
-git checkout release/v0.2.2
+git checkout release/v0.2.3
 
 ```
 
