@@ -27,10 +27,5 @@ The second line of log information above, show the node already run on version v
 ```
 INFO [07-11|06:32:12] Starting peer-to-peer node               instance=gttc/v0.2.3-stable/linux-amd64/go1.13
 ```
-At the end of fifth line of log information above, show the hard fork block height, which should be 2968888
-```
-..... 5 186 126 228 76 149 237]] SideChain:false MCRPCClient:<nil> PBFTEnable:false TrantorBlock:+2968888 TerminusBlock:<nil> LightConfig:<nil>}"
-``` 
-
 
 
