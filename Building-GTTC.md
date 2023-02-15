@@ -1,7 +1,7 @@
 ## Building from source
 
 #### Install Golang
-Install latest distribution of Go (v1.11) if you don't have it already:
+Install latest distribution of Go (v1.13) if you don't have it already:
 
 [See instructions](https://github.com/TTCECO/gttc/wiki/Installing-Go#ubuntu-1404)
 
