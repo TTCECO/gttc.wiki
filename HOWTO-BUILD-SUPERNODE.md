@@ -82,9 +82,9 @@ INFO [04-05|07:15:09] Starting P2P networking
 INFO [04-05|07:15:11] UDP listener up                          self=enode://6a20aeac7332e1b0140c247b8209fb75a7e31d26fcf9d77fdf5f0f139f17957cc80f74db1bea24e2362f592f5e83c41b893cebda871a41298fb2397706633893@10.141.161.80:30303
 INFO [04-05|07:15:11] RLPx listener up                         self=enode://6a20aeac7332e1b0140c247b8209fb75a7e31d26fcf9d77fdf5f0f139f17957cc80f74db1bea24e2362f592f5e83c41b893cebda871a41298fb2397706633893@10.141.161.80:30303
 INFO [04-05|07:15:11] IPC endpoint opened                      url=/Users/liupeng/tmp/mynode/gttc.ipc
-INFO [04-05|07:15:12] Unlocked account                         address=t01F1e2e04Fa8153C7349De27De87439E4a32c1Cd9
+INFO [04-05|07:15:12] Unlocked account                         address=0x1F1e2e04Fa8153C7349De27De87439E4a32c1Cd9
 INFO [04-05|07:15:12] Transaction pool price threshold updated price=18000000000
-INFO [04-05|07:15:12] Etherbase automatically configured       address=t01F1e2e04Fa8153C7349De27De87439E4a32c1Cd9
+INFO [04-05|07:15:12] Etherbase automatically configured       address=0x1F1e2e04Fa8153C7349De27De87439E4a32c1Cd9
 INFO [04-05|07:15:12] Starting mining operation 
 INFO [04-05|07:15:12] Commit new mining work                   number=68276 txs=0 uncles=0 elapsed=222.521µs
 INFO [04-05|07:15:12] Mapped network port                      proto=udp extport=30303 intport=30303 interface="UPNP IGDv1-IP1"
