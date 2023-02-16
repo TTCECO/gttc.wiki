@@ -1,1 +1,1 @@
-If you require any further information, feel free to contact me. peng@ttc.eco
+If you require any further information, feel free to contact us at official@ttc.eco
