@@ -5,7 +5,7 @@
 
 ## Upgrade
 
-Please download the new branch **release/v0.2.4**, build gttc, and restart your node with the same args you use before.
+Please download the new branch **release/v0.2.4**, build gttc or download [gttc binary](https://github.com/TTCECO/gttc/releases/download/v0.2.4/gttc) directly, and restart your node with the same args you use before.
 
 More detail information about build gttc cloud be found on [Building GTTC](https://github.com/TTCECO/gttc/wiki/Building-GTTC)
 
